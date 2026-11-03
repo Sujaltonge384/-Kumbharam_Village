@@ -1450,24 +1450,67 @@ padding: 20PX;
 /* BUTTON */
 
 /* BUTTON */
+/* VIDEO PLAY BUTTON */
+
 .video-btn {
   position: absolute;
   top: 50%;
   left: 50%;
+  z-index: 5;
 
   transform: translate(-50%, -50%);
-  padding: 12px 26px;
 
-  background: rgb(235, 191, 48);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+
+  padding: 14px 28px;
+
+  background: rgba(235, 191, 48, 0.95);
   color: #fff;
-  border: none;
-  border-radius: 30px;
-  font-size: 14px;
+
+  border: 1px solid rgba(255, 255, 255, 0.4);
+  border-radius: 50px;
+
+  font-family: inherit;
+  font-size: 15px;
+  font-weight: 600;
   letter-spacing: 1px;
 
-  opacity: 0;
   cursor: pointer;
-  transition: opacity 0.3s ease;
+
+  opacity: 1;
+  visibility: visible;
+
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.2);
+
+  transition:
+    background 0.3s ease,
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.video-btn:hover {
+  background: #643621;
+
+  transform: translate(-50%, -50%) scale(1.08);
+
+  box-shadow: 0 12px 35px rgba(0, 0, 0, 0.3);
+}
+
+/* KEEP BUTTON VISIBLE BEFORE AND DURING PLAYBACK */
+
+.video-window .video-btn {
+  opacity: 1;
+  visibility: visible;
+}
+.video-window video {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  background: #d8cbb8;
 }
 
 /* SHOW BUTTON */
@@ -2667,4 +2710,84 @@ text-align: center;
 
 .promo-link:hover {
   opacity: 0.7;
+}
+
+
+/* =========================================
+   SMOOTH NAVIGATION SCROLL TRANSITION
+========================================= */
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 115px;
+}
+
+/* Keep target sections below the fixed navbar */
+#village,
+#craft,
+#shop,
+#contact {
+  scroll-margin-top: 115px;
+}
+
+/* Responsive scrolling */
+@media (max-width: 768px) {
+  html {
+    scroll-padding-top: 90px;
+  }
+
+  #village,
+  #craft,
+  #shop,
+  #contact {
+    scroll-margin-top: 90px;
+  }
+}
+
+/* Respect accessibility preferences */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+
+/* ==========================================
+   NAVIGATION CLICKABILITY FIX
+========================================== */
+
+@media (max-width: 768px) {
+
+  .nav.mobile-nav-ready {
+    z-index: 1200;
+  }
+
+  .nav.mobile-nav-ready nav {
+    z-index: 1202;
+  }
+
+  .nav-toggle {
+    z-index: 1203;
+    pointer-events: auto;
+  }
+
+  .nav-backdrop {
+    z-index: 1190;
+    pointer-events: none;
+  }
+
+  .nav-backdrop.is-visible {
+    pointer-events: auto;
+  }
+
+  .nav-backdrop[hidden] {
+    display: none !important;
+  }
+}
+
+/* Transition overlay must never intercept navigation clicks. */
+
+.page-transition,
+.page-transition.active {
+  pointer-events: none !important;
 }

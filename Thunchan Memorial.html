@@ -4,11 +4,13 @@
   <meta charset="UTF-8">
   <title>Thunchan Memrrial</title>
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" href="assets/favicon.png" type="image/x-icon">
+
 
   <!-- Lora -->
   <link href="https://fonts.googleapis.com/css2?family=Lora:wght@400;500&display=swap" rel="stylesheet">
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
-
+<link rel="stylesheet" href="responsive.css">
   <link rel="stylesheet" href="style.css" >
   <link rel="stylesheet" href="places.css" >
 </head>
@@ -23,7 +25,9 @@
 
   <!-- CENTER LOGO -->
   <div class="logo">
-    <img id="logoImg" src="assets/images/logo.png">
+    <img id="logoImg" src="assets/images/logo.png"  alt="Kumbharam Village"
+  loading="eager"
+  decoding="async">
 
     <h1>Kumbharam Village</h1>
     <h2>Moulded by Time, Fired by Resilience</h2>
@@ -42,9 +46,11 @@
 <section class="hero-shop" id="shop">
 
   <!-- BACKGROUND VIDEO -->
-    <video class="hero-video" autoplay muted loop playsinline>
-    <source src="assets/images/places/nilambur-background.mp4" type="video/mp4">
-  </video>
+    <video class="hero-video" autoplay muted loop playsinline
+       preload="none" data-lazy-video>
+  <source data-src="assets/images/places/nilambur-background.mp4"
+          type="video/mp4">
+</video>
 
   <!-- DARK OVERLAY (for readability) -->
   
@@ -67,7 +73,7 @@
    HERO IMAGE
 ================================ -->
 <section class="destination-hero">
-  <img src="assets/images/places/Thunchan Memorial.jpeg" alt="Hanging Bridge Nilambur">
+  <img loading="lazy" decoding="async" src="assets/images/places/Thunchan Memorial.jpeg" alt="Hanging Bridge Nilambur">
 </section>
 
 
@@ -96,7 +102,7 @@
 
   <div class="reach-row">
     <div class="reach-icon">
-      <img src="assets/images/places/road.png" alt="Bus">
+      <img loading="lazy" decoding="async" src="assets/images/places/road.png" alt="Bus">
     </div>
     <div class="reach-content">
       <span class="reach-mode">By Road</span>
@@ -106,7 +112,7 @@
 
   <div class="reach-row">
     <div class="reach-icon">
-      <img src="assets/images/places/train.png" alt="Train">
+      <img loading="lazy" decoding="async" src="assets/images/places/train.png" alt="Train">
     </div>
     <div class="reach-content">
       <span class="reach-mode">By Rail</span>
@@ -116,7 +122,7 @@
 
   <div class="reach-row">
     <div class="reach-icon">
-      <img src="assets/images/places/air.png" alt="Flight">
+      <img loading="lazy" decoding="async" src="assets/images/places/air.png" alt="Flight">
     </div>
     <div class="reach-content">
       <span class="reach-mode">By Air</span>
@@ -165,7 +171,7 @@
 
     <!-- CARD 1 -->
     <a href="Nilambur.html" class="place-card">
-      <img src="assets/images/places/Nilambur.jpeg" alt="Nilambur">
+      <img loading="lazy" decoding="async" src="assets/images/places/Nilambur.jpeg" alt="Nilambur">
       <div class="place-overlay">
         <h3>Nilambur</h3>
       </div>
@@ -173,7 +179,7 @@
 
     <!-- CARD 2 -->
     <a href="Adyanpara Waterfall.html" class="place-card">
-      <img src="assets/images/places/Adyanpara Waterfall.jpeg" alt="Arya Vaidya Sala Kottakkal">
+      <img loading="lazy" decoding="async" src="assets/images/places/Adyanpara Waterfall.jpeg" alt="Arya Vaidya Sala Kottakkal">
       <div class="place-overlay">
         <h3>Adyanpara Waterfall</h3>
       </div>
@@ -181,7 +187,7 @@
 
     <!-- CARD 3 -->
     <a href="Hanging Bridge Nilambur.html" class="place-card">
-      <img src="assets/images/places/hanging-bridge-nilambur.jpeg" alt="Hanging Bridge Nilambur">
+      <img loading="lazy" decoding="async" src="assets/images/places/hanging-bridge-nilambur.jpeg" alt="Hanging Bridge Nilambur">
       <div class="place-overlay">
         <h3>Hanging Bridge Nilambur</h3>
       </div>
@@ -189,7 +195,7 @@
 
     <!-- CARD 4 -->
     <a href="Arya Vaidya.html" class="place-card">
-      <img src="assets/images/places/Arya Vaidya Sala, Kottakkal.jpeg" alt="Arya Vaidya Sala Kottakkal">
+      <img loading="lazy" decoding="async" src="assets/images/places/Arya Vaidya Sala, Kottakkal.jpeg" alt="Arya Vaidya Sala Kottakkal">
       <div class="place-overlay">
         <h3>Arya Vaidya Sala, Kottakkal</h3>
       </div>
@@ -276,7 +282,9 @@
   <!-- CENTER LOGO -->
    <a href="index.html"> 
 
-    <img id="logoImg" src="assets/images/logo.png">
+    <img id="logoImg" src="assets/images/logo.png"  alt="Kumbharam Village"
+  loading="eager"
+  decoding="async">
     <h1>Kumbharam Village</h1>
     <h2>Moulded by Time, Fired by Resilience</h2></a>
   </div>
@@ -284,8 +292,9 @@
    All rights reserved © 2026 Kumbharam Village
 </footer>
 
+<script src="mobile-navigation.js"></script>
 <script src="weather.js"></script>
-
+<script src="media-optimizer.js"></script>
 <script src="transition.js"></script>
 <script src="animations.js"></script>
 </body>

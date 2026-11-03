@@ -3,11 +3,12 @@
 <head>
   <meta charset="UTF-8">
   <title>Welcome </title>
+<link rel="icon" href="assets/favicon.png" type="image/x-icon">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
   <!-- Lora -->
   <link href="https://fonts.googleapis.com/css2?family=Lora:wght@400;500&display=swap" rel="stylesheet">
-
+<link rel="stylesheet" href="responsive.css">
   <link rel="stylesheet" href="style.css">
 </head>
 
@@ -21,7 +22,9 @@
 
   <!-- CENTER LOGO -->
   <div class="logo">
-    <img id="logoImg" src="assets/images/logo.png">
+    <img id="logoImg" src="assets/images/logo.png" alt="Kumbharam Village"
+  loading="eager"
+  decoding="async">
 
     <h1>Kumbharam Village</h1>
     <h2>Moulded by Time, Fired by Resilience</h2>
@@ -40,11 +43,23 @@
 
 <!-- HERO -->
 <section class="hero">
+ 
+<!-- HOME HERO BACKGROUND VIDEO -->
+<video
+  class="hero-video"
+  autoplay
+  muted
+  loop
+  playsinline
+  preload="none"
+  data-lazy-video
+>
+  <source
+    data-src="assets/images/Home-Hero-background-Picwand.mp4"
+    type="video/mp4"
+  >
+</video>
 
-  <!-- BACKGROUND VIDEO -->
-  <video class="hero-video" autoplay muted loop playsinline>
-    <source src="assets/images/Home-Hero-background-Picwand.mp4" type="video/mp4">
-  </video>
 
   <!-- DARK OVERLAY (for readability) -->
   
@@ -339,15 +354,33 @@
 
 <section class="video-window-section">
 
-  <div class="bg-text">POTTERY POTTERY POTTERY POTTERY POTTERY</div>
+  <div class="bg-text">
+    POTTERY POTTERY POTTERY POTTERY POTTERY
+  </div>
 
   <div class="video-window" id="videoWindow">
 
-    <video id="windowVideo" muted playsinline>
-      <source src="assets/images/window-video.mp4" type="video/mp4">
+    <video
+      id="windowVideo"
+      muted
+      playsinline
+      preload="none"
+      poster="assets/images/window-video-poster.png"
+    >
+      <source
+        data-src="assets/images/window-video.mp4"
+        type="video/mp4"
+      >
     </video>
 
-    <button class="video-btn" id="videoBtn">Play Video</button>
+    <button
+      class="video-btn"
+      id="videoBtn"
+      type="button"
+      aria-label="Play pottery video"
+    >
+      ▶ Play Video
+    </button>
 
   </div>
 
@@ -368,49 +401,49 @@
     
     <div class="exp-card tall">
       <div class="exp-slider">
-        <img src="assets/images/shop/shop image 1.jpg.jpeg" class="active">
-        <img src="assets/images/shop/shop image 3.jpg.jpeg">
-        <img src="assets/images/shop/shop image 5.jpg.jpeg">
+        <img loading="lazy" decoding="async" src="assets/images/shop/shop image 1.jpg.jpeg" class="active">
+        <img loading="lazy" decoding="async" src="assets/images/shop/shop image 3.jpg.jpeg">
+        <img loading="lazy" decoding="async" src="assets/images/shop/shop image 5.jpg.jpeg">
       </div>
     </div>
 
     <div class="exp-card vtall">
       <div class="exp-slider">
-        <img src="assets/images/shop/shop image 2.jpg.jpeg" class="active">
-        <img src="assets/images/shop/shop image 6.jpg.jpeg">
-        <img src="assets/images/shop/shop image 4.jpg.jpeg">
+        <img loading="lazy" decoding="async" src="assets/images/shop/shop image 2.jpg.jpeg" class="active">
+        <img loading="lazy" decoding="async" src="assets/images/shop/shop image 6.jpg.jpeg">
+        <img loading="lazy" decoding="async" src="assets/images/shop/shop image 4.jpg.jpeg">
       </div>
     </div>
 
     <div class="exp-card tall">
       <div class="exp-slider">
-       <img src="assets/images/shop/shop image 3.jpg.jpeg" class="active">
-        <img src="assets/images/shop/shop image 5.jpg.jpeg">
-        <img src="assets/images/shop/shop image 1.jpg.jpeg">
+       <img loading="lazy" decoding="async" src="assets/images/shop/shop image 3.jpg.jpeg" class="active">
+        <img loading="lazy" decoding="async" src="assets/images/shop/shop image 5.jpg.jpeg">
+        <img loading="lazy" decoding="async" src="assets/images/shop/shop image 1.jpg.jpeg">
       </div>
     </div>
 
     <div class="exp-card medium">
       <div class="exp-slider">
-        <img src="assets/images/shop/shop image 4.jpg.jpeg" class="active">
-        <img src="assets/images/shop/shop image 2.jpg.jpeg">
-        <img src="assets/images/shop/shop image 6.jpg.jpeg">
+        <img loading="lazy" decoding="async" src="assets/images/shop/shop image 4.jpg.jpeg" class="active">
+        <img loading="lazy" decoding="async" src="assets/images/shop/shop image 2.jpg.jpeg">
+        <img loading="lazy" decoding="async" src="assets/images/shop/shop image 6.jpg.jpeg">
       </div>
     </div>
 
     <div class="exp-card short">
       <div class="exp-slider">
-        <img src="assets/images/shop/shop image 5.jpg.jpeg" class="active">
-        <img src="assets/images/shop/shop image 1.jpg.jpeg">
-        <img src="assets/images/shop/shop image 3.jpg.jpeg">
+        <img loading="lazy" decoding="async" src="assets/images/shop/shop image 5.jpg.jpeg" class="active">
+        <img loading="lazy" decoding="async" src="assets/images/shop/shop image 1.jpg.jpeg">
+        <img loading="lazy" decoding="async" src="assets/images/shop/shop image 3.jpg.jpeg">
       </div>
     </div>
 
     <div class="exp-card medium">
       <div class="exp-slider">
-        <img src="assets/images/shop/shop image 6.jpg.jpeg" class="active">
-        <img src="assets/images/shop/shop image 4.jpg.jpeg">
-        <img src="assets/images/shop/shop image 2.jpg.jpeg">
+        <img loading="lazy" decoding="async" src="assets/images/shop/shop image 6.jpg.jpeg" class="active">
+        <img loading="lazy" decoding="async" src="assets/images/shop/shop image 4.jpg.jpeg">
+        <img loading="lazy" decoding="async" src="assets/images/shop/shop image 2.jpg.jpeg">
       </div>
     </div>
 
@@ -436,7 +469,7 @@
 
     <!-- CARD 1 -->
     <a href="Nilambur.html" class="place-card">
-      <img src="assets/images/places/Nilambur.jpeg" alt="Nilambur">
+      <img loading="lazy" decoding="async" src="assets/images/places/Nilambur.jpeg" alt="Nilambur">
       <div class="place-overlay">
         <h3>Nilambur</h3>
       </div>
@@ -444,7 +477,7 @@
 
     <!-- CARD 2 -->
     <a href="Thunchan Memorial.html" class="place-card">
-      <img src="assets/images/places/Thunchan Memorial.jpeg" alt="Thunchan Memorial">
+      <img loading="lazy" decoding="async" src="assets/images/places/Thunchan Memorial.jpeg" alt="Thunchan Memorial">
       <div class="place-overlay">
         <h3>Thunchan Memorial</h3>
       </div>
@@ -452,7 +485,7 @@
 
     <!-- CARD 3 -->
     <a href="Hanging Bridge Nilambur.html" class="place-card">
-      <img src="assets/images/places/hanging-bridge-nilambur.jpeg" alt="Hanging Bridge Nilambur">
+      <img loading="lazy" decoding="async" src="assets/images/places/hanging-bridge-nilambur.jpeg" alt="Hanging Bridge Nilambur">
       <div class="place-overlay">
         <h3>Hanging Bridge Nilambur</h3>
       </div>
@@ -460,7 +493,7 @@
 
     <!-- CARD 4 -->
      <a href="Adyanpara Waterfall.html" class="place-card">
-      <img src="assets/images/places/Adyanpara Waterfall.jpeg" alt="Arya Vaidya Sala Kottakkal">
+      <img loading="lazy" decoding="async" src="assets/images/places/Adyanpara Waterfall.jpeg" alt="Arya Vaidya Sala Kottakkal">
       <div class="place-overlay">
         <h3>Adyanpara Waterfall</h3>
       </div>
@@ -575,7 +608,9 @@
   <!-- CENTER LOGO -->
    <a href="index.html"> 
 
-    <img id="logoImg" src="assets/images/logo.png">
+    <img id="logoImg" src="assets/images/logo.png"  alt="Kumbharam Village"
+  loading="eager"
+  decoding="async">
     <h1>Kumbharam Village</h1>
     <h2>Moulded by Time, Fired by Resilience</h2></a>
   </div>
@@ -591,8 +626,8 @@
 </div>
 
 
-
-
+<script src="mobile-navigation.js"></script>
+<script src="media-optimizer.js"></script>
 <script src="transition.js"></script>
 <script src="animations.js"></script>
 </body>

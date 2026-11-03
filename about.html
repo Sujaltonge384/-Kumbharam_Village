@@ -3,10 +3,13 @@
 <head>
   <meta charset="UTF-8">
   <title>About</title>
+  <link rel="icon" href="assets/favicon.png" type="image/x-icon">
+
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
   <!-- Lora -->
   <link href="https://fonts.googleapis.com/css2?family=Lora:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="responsive.css">
 
   <link rel="stylesheet" href="style.css">
 </head>
@@ -20,7 +23,9 @@
 
   <!-- CENTER LOGO -->
   <div class="logo">
-    <img id="logoImg" src="assets/images/logo.png">
+    <img id="logoImg" src="assets/images/logo.png"  alt="Kumbharam Village"
+  loading="eager"
+  decoding="async">
 
     <h1>Kumbharam Village</h1>
     <h2>Moulded by Time, Fired by Resilience</h2>
@@ -72,13 +77,13 @@
   <!-- IMAGE ROW -->
   <div class="about-image-row">
     <div class="about-img">
-      <img src="assets/images/about 2 img1.jpg" alt="">
+      <img loading="lazy" decoding="async" src="assets/images/about 2 img1.jpg" alt="">
     </div>
     <div class="about-img">
-      <img src="assets/images/about 2 img2.jpg" alt="">
+      <img loading="lazy" decoding="async" src="assets/images/about 2 img2.jpg" alt="">
     </div>
     <div class="about-img">
-      <img src="assets/images/about 2 img3.jpg " alt="">
+      <img loading="lazy" decoding="async" src="assets/images/about 2 img3.jpg " alt="">
     </div>
   </div>
 
@@ -89,7 +94,7 @@
 <section class="video-trigger-section">
   <h2 style="color: #643621;">Locate Aruvakode</h2>
   <div class="video-trigger-container" onclick="openVideoModal1()">
-    <img src="assets/images/updated-map.jpeg" alt="Map 1" class="video-thumbnail">
+    <img loading="lazy" decoding="async" src="assets/images/updated-map.jpeg" alt="Map 1" class="video-thumbnail">
       <div class="map-overlay-text">Click to view location video</div>
   </div>
 </section>
@@ -97,7 +102,8 @@
 <div id="videoModal1" class="modal-overlay">
   <div class="modal-content">
     <span class="modal-close" onclick="closeVideoModal1()">&times;</span>
-    <video id="modalVideo1" controls>
+    <video id="modalVideo1" controls preload="none"
+       data-click-to-load>
       <source src="assets/images/New-map-video.mp4" type="video/mp4">
     </video>
   </div>
@@ -161,7 +167,7 @@
 
 <section class="video-trigger-section-1">
   <div class="video-trigger-container" onclick="openVideoModal2()">
-    <img src="assets/images/history.png" alt="Map 2" class="video-thumbnail">
+    <img loading="lazy" decoding="async" src="assets/images/history.png" alt="Map 2" class="video-thumbnail">
       <div class="map-overlay-text">Click to view History video</div>
   </div>
 </section>
@@ -169,7 +175,8 @@
 <div id="videoModal2" class="modal-overlay">
   <div class="modal-content">
     <span class="modal-close" onclick="closeVideoModal2()">&times;</span>
-    <video id="modalVideo2" controls>
+    <video id="modalVideo2" controls preload="none"
+       data-click-to-load>
       <source src="assets/images/history-video.mp4" type="video/mp4">
     </video>
   </div>
@@ -287,7 +294,9 @@
   <!-- CENTER LOGO -->
    <a href="index.html"> 
 
-    <img id="logoImg" src="assets/images/logo.png">
+    <img id="logoImg" src="assets/images/logo.png"  alt="Kumbharam Village"
+  loading="eager"
+  decoding="async">
     <h1>Kumbharam Village</h1>
     <h2>Moulded by Time, Fired by Resilience</h2></a>
   </div>
@@ -301,8 +310,9 @@
 </div>
 
 
-
+<script src="mobile-navigation.js"></script>
 <script src="transition.js"></script>
 <script src="animations.js"></script>
+<script src="media-optimizer.js"></script>
 </body>
 </html>

@@ -4,10 +4,12 @@
   <meta charset="UTF-8">
   <title>Shop</title>
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" href="assets/favicon.png" type="image/x-icon">
+
 
   <!-- Lora -->
   <link href="https://fonts.googleapis.com/css2?family=Lora:wght@400;500&display=swap" rel="stylesheet">
-
+<link rel="stylesheet" href="responsive.css">
   <link rel="stylesheet" href="style.css" >
   <link rel="stylesheet" href="shop-style.css" >
 </head>
@@ -22,7 +24,9 @@
 
   <!-- CENTER LOGO -->
   <div class="logo">
-    <img id="logoImg" src="assets/images/logo.png">
+    <img id="logoImg" src="assets/images/logo.png"  alt="Kumbharam Village"
+  loading="eager"
+  decoding="async">
 
     <h1>Kumbharam Village</h1>
     <h2>Moulded by Time, Fired by Resilience</h2>
@@ -44,9 +48,10 @@
 
   <!-- BACKGROUND VIDEO -->
   
-<video class="hero-video" autoplay muted loop playsinline>
-    <source src="assets/images/shop-video.mp4" type="video/mp4">
-  </video>
+<video class="hero-video" autoplay muted loop playsinline
+       preload="none" data-lazy-video>
+  <source data-src="assets/images/shop-video.mp4" type="video/mp4">
+</video>
   <!-- DARK OVERLAY (for readability) -->
   
 
@@ -86,14 +91,14 @@
   <div class="hero-right">
 
     <div class="hero-right-card zoom">
-      <img src="assets/images/shop/up.PNG" alt="">
+      <img loading="lazy" decoding="async" src="assets/images/shop/up.PNG" alt="">
       <div class="right-text">
         <h3>MASTER THE ART OF POTTERY</h3>
       </div>
     </div>
 
     <div class="hero-right-card zoom">
-      <img src="assets/images/shop/down.PNG" alt="">
+      <img loading="lazy" decoding="async" src="assets/images/shop/down.PNG" alt="">
       <div class="right-text bottom">
         <h3>EVERY PIECE TELLS A STORY</h3>
       </div>
@@ -112,42 +117,42 @@
 
     <div class="category-item">
       <div class="category-img">
-        <img src="assets/images/shop/cat-img-1.jpg" alt="Kitchenware">
+        <img loading="lazy" decoding="async" src="assets/images/shop/cat-img-1.jpg" alt="Kitchenware">
       </div>
       <p>Kitchenware</p>
     </div>
 
     <div class="category-item">
       <div class="category-img">
-        <img src="assets/images/shop/cat-img-2.jpg" alt="3D Wall Murals">
+        <img loading="lazy" decoding="async" src="assets/images/shop/cat-img-2.jpg" alt="3D Wall Murals">
       </div>
       <p>3D Wall Murals</p>
     </div>
 
     <div class="category-item">
       <div class="category-img">
-        <img src="assets/images/shop/cat-img-3.jpg" alt="Decors">
+        <img loading="lazy" decoding="async" src="assets/images/shop/cat-img-3.jpg" alt="Decors">
       </div>
       <p>Decors</p>
     </div>
 
     <div class="category-item">
       <div class="category-img">
-        <img src="assets/images/shop/cat-img-4.png" alt="Resort Collections">
+        <img loading="lazy" decoding="async" src="assets/images/shop/cat-img-4.png" alt="Resort Collections">
       </div>
       <p>Resort Collections</p>
     </div>
 
     <div class="category-item">
       <div class="category-img">
-        <img src="assets/images/shop/cat-img-5.jpg" alt="Large Vases">
+        <img loading="lazy" decoding="async" src="assets/images/shop/cat-img-5.jpg" alt="Large Vases">
       </div>
       <p>Large Vases</p>
     </div>
 
     <div class="category-item">
       <div class="category-img">
-        <img src="assets/images/shop/cat-img-6.jpg" alt="Tablewares">
+        <img loading="lazy" decoding="async" src="assets/images/shop/cat-img-6.jpg" alt="Tablewares">
       </div>
       <p>Tablewares</p>
     </div>
@@ -174,8 +179,8 @@
         <div class="trend-card">
           <span class="discount">-17%</span>
           <div class="trend-img">
-            <img src="assets/images/shop/shop-t1.jpg" class="img-main">
-            <img src="assets/images/shop/shop-t1-hover.jpg" class="img-hover">
+            <img loading="lazy" decoding="async" src="assets/images/shop/shop-t1.jpg" class="img-main">
+            <img loading="lazy" decoding="async" src="assets/images/shop/shop-t1-hover.jpg" class="img-hover">
           </div>
           <p class="cat">KITCHENWARE</p>
           <h3>BLACK CHEENACHATTI</h3>
@@ -185,8 +190,8 @@
        <div class="trend-card">
           <span class="discount">-17%</span>
           <div class="trend-img">
-            <img src="assets/images/shop/shop-t2.jpg" class="img-main">
-            <img src="assets/images/shop/shop-t2-hover.jpg" class="img-hover">
+            <img loading="lazy" decoding="async" src="assets/images/shop/shop-t2.jpg" class="img-main">
+            <img loading="lazy" decoding="async" src="assets/images/shop/shop-t2-hover.jpg" class="img-hover">
           </div>
           <p class="cat">KITCHENWARE</p>
           <h3>FRY PAN BLACK</h3>
@@ -196,8 +201,8 @@
         <div class="trend-card">
           <span class="discount">-17%</span>
           <div class="trend-img">
-            <img src="assets/images/shop/shop-t3.jpg" class="img-main">
-            <img src="assets/images/shop/shop-t3.jpg" class="img-hover">
+            <img loading="lazy" decoding="async" src="assets/images/shop/shop-t3.jpg" class="img-main">
+            <img loading="lazy" decoding="async" src="assets/images/shop/shop-t3.jpg" class="img-hover">
           </div>
           <p class="cat">KITCHENWARE</p>
           <h3>VALPATHRAM/SINGLE HANDLE HANDI</h3>
@@ -207,8 +212,8 @@
         <div class="trend-card">
           <span class="discount">-17%</span>
           <div class="trend-img">
-            <img src="assets/images/shop/shop-na-1.jpg" class="img-main">
-            <img src="assets/images/shop/shop-na-1-hover.jpg" class="img-hover">
+            <img loading="lazy" decoding="async" src="assets/images/shop/shop-na-1.jpg" class="img-main">
+            <img loading="lazy" decoding="async" src="assets/images/shop/shop-na-1-hover.jpg" class="img-hover">
           </div>
           <p class="cat">KITCHENWARE</p>
           <h3>SAMBARKALAM</h3>
@@ -218,8 +223,8 @@
         <div class="trend-card">
           <span class="discount">-17%</span>
           <div class="trend-img">
-            <img src="assets/images/shop/shop-t5.jpg" class="img-main">
-            <img src="assets/images/shop/shop-t5-hover.jpg" class="img-hover">
+            <img loading="lazy" decoding="async" src="assets/images/shop/shop-t5.jpg" class="img-main">
+            <img loading="lazy" decoding="async" src="assets/images/shop/shop-t5-hover.jpg" class="img-hover">
           </div>
           <p class="cat">KITCHENWARE</p>
           <h3>FULKA MAKER</h3>
@@ -229,8 +234,8 @@
 <div class="trend-card">
   <span class="discount">-17%</span>
   <div class="trend-img">
-    <img src="assets/images/shop/shop-t4.jpg" class="img-main">
-    <img src="assets/images/shop/shop-t4-hover.jpg" class="img-hover">
+    <img loading="lazy" decoding="async" src="assets/images/shop/shop-t4.jpg" class="img-main">
+    <img loading="lazy" decoding="async" src="assets/images/shop/shop-t4-hover.jpg" class="img-hover">
   </div>
   <p class="cat">KITCHENWARE</p>
   <h3>URUL / HANDI</h3>
@@ -253,7 +258,7 @@
     <!-- COLUMN 1 -->
     <div class="shop-col col-1">
       <div class="img-box">
-        <img src="assets/images/shop/3-img-1.jpg" alt="">
+        <img loading="lazy" decoding="async" src="assets/images/shop/3-img-1.jpg" alt="">
       </div>
       <div class="text-box">
         <span class="tag">Crafted with Care</span>
@@ -264,7 +269,7 @@
     <!-- COLUMN 2 -->
     <div class="shop-col col-2">
       <div class="img-box full">
-        <img src="assets/images/shop/3-img-2.jpg" alt="">
+        <img loading="lazy" decoding="async" src="assets/images/shop/3-img-2.jpg" alt="">
         <div class="overlay-text">
           <h2>Interior Decors
             <br>Elevate spaces with artistic terracotta elegance.</h2>
@@ -279,7 +284,7 @@
         <h3>Tradition meets precision for perfect creations.</h3>
       </div>
       <div class="img-box">
-        <img src="assets/images/shop/3-img-3.jpg" alt="">
+        <img loading="lazy" decoding="async" src="assets/images/shop/3-img-3.jpg" alt="">
       </div>
     </div>
 
@@ -299,7 +304,7 @@
 
     <!-- LEFT IMAGE -->
     <div class="reviews-image">
-      <img src="assets/images/shop/shop-reveiw.jpg" alt="Terracotta pottery">
+      <img loading="lazy" decoding="async" src="assets/images/shop/shop-reveiw.jpg" alt="Terracotta pottery">
     </div>
 
     <!-- RIGHT CONTENT -->
@@ -360,8 +365,8 @@
     <div class="arrival-card">
       <span class="discount">-17%</span>
       <div class="arrival-img">
-        <img src="assets/images/shop/shop-na-1.jpg" class="img-main">
-        <img src="assets/images/shop/shop-na-1-hover.jpg" class="img-hover">
+        <img loading="lazy" decoding="async" src="assets/images/shop/shop-na-1.jpg" class="img-main">
+        <img loading="lazy" decoding="async" src="assets/images/shop/shop-na-1-hover.jpg" class="img-hover">
       </div>
       <p class="cat">KITCHENWARE</p>
       <h3>SAMBARKALAM</h3>
@@ -371,8 +376,8 @@
     <div class="arrival-card">
       <span class="discount">-17%</span>
       <div class="arrival-img">
-        <img src="assets/images/shop/shop-na-2.jpg" class="img-main">
-        <img src="assets/images/shop/shop-na-2-hover.jpg" class="img-hover">
+        <img loading="lazy" decoding="async" src="assets/images/shop/shop-na-2.jpg" class="img-main">
+        <img loading="lazy" decoding="async" src="assets/images/shop/shop-na-2-hover.jpg" class="img-hover">
       </div>
       <p class="cat">KITCHENWARE</p>
       <h3>DAVARA RED</h3>
@@ -382,8 +387,8 @@
     <div class="arrival-card">
       <span class="discount">-17%</span>
       <div class="arrival-img">
-        <img src="assets/images/shop/shop-t3.jpg" class="img-main">
-        <img src="assets/images/shop/shop-t3.jpg" class="img-hover">
+        <img loading="lazy" decoding="async" src="assets/images/shop/shop-t3.jpg" class="img-main">
+        <img loading="lazy" decoding="async" src="assets/images/shop/shop-t3.jpg" class="img-hover">
       </div>
       <p class="cat">KITCHENWARE</p>
       <h3>VALPATHRAM/SINGLE HANDLE HANDI</h3>
@@ -393,8 +398,8 @@
     <div class="arrival-card">
       <span class="discount">-17%</span>
       <div class="arrival-img">
-        <img src="assets/images/shop/shop-t4.jpg" class="img-main">
-        <img src="assets/images/shop/shop-t4-hover.jpg" class="img-hover">
+        <img loading="lazy" decoding="async" src="assets/images/shop/shop-t4.jpg" class="img-main">
+        <img loading="lazy" decoding="async" src="assets/images/shop/shop-t4-hover.jpg" class="img-hover">
       </div>
       <p class="cat">KITCHENWARE</p>
       <h3>BLACK CHEENACHATTI</h3>
@@ -415,11 +420,11 @@
 <section class="image-pair-section">
 
   <div class="image-box">
-    <img src="assets/images/shop/shop-left 2.jpg" alt="Pottery making">
+    <img loading="lazy" decoding="async" src="assets/images/shop/shop-left 2.jpg" alt="Pottery making">
   </div>
 
   <div class="image-box">
-    <img src="assets/images/shop/shop 2pairimg.jpg" alt="Terracotta pots">
+    <img loading="lazy" decoding="async" src="assets/images/shop/shop 2pairimg.jpg" alt="Terracotta pots">
   </div>
 
 </section>
@@ -503,7 +508,9 @@
   <!-- CENTER LOGO -->
    <a href="index.html"> 
 
-    <img id="logoImg" src="assets/images/logo.png">
+    <img id="logoImg" src="assets/images/logo.png"  alt="Kumbharam Village"
+  loading="eager"
+  decoding="async">
     <h1>Kumbharam Village</h1>
     <h2>Moulded by Time, Fired by Resilience</h2></a>
   </div>
@@ -514,7 +521,8 @@
 <script src="transition.js"></script>
 <script src="animations.js"></script>
 <script src="shop-animation.js"></script>
-
+<script src="media-optimizer.js"></script>
+<script src="mobile-navigation.js"></script>
 <script>
 document.addEventListener('DOMContentLoaded', () => {
   const track = document.getElementById('trendingTrack');
