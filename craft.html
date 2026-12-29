@@ -2,456 +2,292 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <title>Craft</title>
+  <title>The Craft — Kumbharam Village</title>
+  <meta name="description" content="Follow the traditional pottery process at Aruvakode, Kumbharam Village — from clay collection and shaping on the wheel to firing and finishing.">
   <link rel="icon" href="assets/favicon.png" type="image/png">
-
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-  <!-- Lora -->
-  <link href="https://fonts.googleapis.com/css2?family=Lora:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="responsive.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;0,600;1,400&family=Playfair+Display:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+
   <link rel="stylesheet" href="style.css">
   <link rel="stylesheet" href="craft.css">
+  <link rel="stylesheet" href="motion.css">
+  <link rel="stylesheet" href="responsive.css">
 </head>
 
 <body data-page-title="Craft">
 
 <header class="nav">
-
-  <!-- LEFT EMPTY SPACE (balances nav) -->
   <div class="nav-spacer"></div>
 
-  <!-- CENTER LOGO -->
-  <div class="logo">
-    <img id="logoImg" src="assets/images/logo.png"  alt="Kumbharam Village"
-  loading="eager"
-  decoding="async">
+  <a href="index.html" class="logo nav-link" data-title="Welcome">
+    <img id="logoImg" src="assets/images/logo.png" alt="Kumbharam Village" loading="eager" decoding="async">
+    <span class="logo-title">Kumbharam Village</span>
+    <span class="logo-subtitle">Moulded by Time, Fired by Resilience</span>
+  </a>
 
-    <h1>Kumbharam Village</h1>
-    <h2>Moulded by Time, Fired by Resilience</h2>
-  </div>
-
-  <!-- RIGHT NAV -->
   <nav>
     <a href="index.html" class="nav-link" data-title="Welcome">Home</a>
-    <a href="about.html">Village</a>
-    <a href="craft.html">Craft</a>
-    <a href="shop.html">Shop</a>
+    <a href="about.html" class="nav-link" data-title="Village">Village</a>
+    <a href="craft.html" class="nav-link" data-title="Craft" aria-current="page">Craft</a>
+    <a href="shop.html" class="nav-link" data-title="Shop">Shop</a>
     <a href="#contact">Contact</a>
   </nav>
-
 </header>
 
-
-
-
 <!-- HERO -->
-<section class="hero-about">
-
-  <!-- BACKGROUND VIDEO -->
-  
-<video class="hero-video" autoplay muted loop playsinline>
+<section class="hero-about hero-with-cue">
+  <video class="hero-video" autoplay muted loop playsinline preload="metadata">
     <source src="assets/images/looped2.mp4" type="video/mp4">
   </video>
-  <!-- DARK OVERLAY (for readability) -->
-  
-
+  <div class="hero-overlay hero-overlay--warm"></div>
+  <div class="hero-caption">
+    <span class="hero-eyebrow">Aruvakode Pottery Process</span>
+    <h1 class="hero-display">Shaped by Earth &amp; Hand</h1>
+  </div>
+  <a href="#timeline" class="scroll-cue" aria-label="Scroll to craft timeline">
+    <span class="scroll-cue-label">Scroll</span>
+    <span class="scroll-cue-line"></span>
+  </a>
 </section>
 
+<!-- CONTINUOUS SVG CRAFT TIMELINE -->
+<section class="craft-timeline" id="timeline">
+  <div class="craft-timeline-inner">
 
-<section class="craft-timeline">
+    <!-- Dynamic continuous SVG path drawn in craft.js -->
+    <svg class="craft-svg-layer" id="craftSvgLayer" aria-hidden="true">
+      <path id="craftCurveBg" class="craft-curve-bg" d="" />
+      <path id="craftCurveProgress" class="craft-curve-progress" d="" />
+      <circle id="craftCurveBead" class="craft-curve-bead" cx="0" cy="0" r="6" />
+    </svg>
 
-  <!-- CENTER INTRO -->
-  <div class="timeline-center">
-  <h2>
-    Let the<br>
-    Craft begin.
-  </h2>
-
-  <!-- FIRST CURVE: ATTACHED TO CENTER TEXT -->
-  <svg class="intro-curve" viewBox="0 0 300 200">
-    <path
-      d="M 150 0 C 150 120, 60 100, 60 200"
-      fill="none"
-      stroke="#c48a2c"
-      stroke-width="2"
-      stroke-linecap="round"
-    />
-  </svg>
-</div>
-
-
-  <!-- SECTION 1 : ONE IMAGE left + TEXT -->
-  <div class="timeline-row left">
-
-     <div class="timeline-image single">
-      <img loading="lazy" decoding="async" src="assets/images/craft/craft-img-1.jpeg">
-    </div>
-
-    <div class="timeline-text">
-      <h3>Clay Collection</h3>
-      <p>
-       Natural clay is sourced and cleaned to remove stones and impurities.
-      </p>
-    </div>
-
-  </div>
-
-  <!-- SECTION 2 : LARGE + SMALL IMAGE right + TEXT -->
-  <div class="timeline-row right">
-
-   <svg class="timeline-curve" viewBox="0 0 300 200" xmlns="http://www.w3.org/2000/svg">
-    <path
-    d="
-      M 0 0
-      C 0 120,
-        180 80,
-        300 200
-    "
-    fill="none"
-    stroke="#c48a2c"
-    stroke-width="2"
-    stroke-linecap="round"
-    stroke-linejoin="round"
-    />
-  </svg>
-
-
-
-    <div class="timeline-text">
-      <h3>Clay Preparation </h3>
-      <p>
-        Water is added and the clay is kneaded until it becomes smooth and workable.
-      </p>
-    </div>
-
-    <div class="timeline-image stacked">
-      <img loading="lazy" decoding="async" src="assets/images/craft/craft-img-2.jpeg" class="img-large">
-    </div>
-
-  </div>
-
-<!-- SECTION 3: LARGE + SMALL IMAGE left + TEXT -->
-
-
-<div class="timeline-row right">
-
-   <svg class="timeline-curve" viewBox="0 0 300 200" xmlns="http://www.w3.org/2000/svg">
-  <path
-    d="
-      M 300 0
-      C 300 120,
-        120 80,
-        0 200
-    "
-    fill="none"
-    stroke="#c48a2c"
-    stroke-width="2"
-    stroke-linecap="round"
-    stroke-linejoin="round"
-  />
-   </svg>
-
-    <div class="timeline-image stacked">
-      <img loading="lazy" decoding="async" src="assets/images/craft/craft-img-3.jpeg" class="img-large">
-    </div>
-
-    <div class="timeline-text">
-   
-      <h3>Shaping on the Wheel</h3>
-      <p>
-        Skilled artisans shape the clay on a spinning wheel, forming pots with precision.
-      </p>
-    </div>
-
-    
-
-  </div>
-  
-  <!-- SECTION 4 : LARGE + SMALL IMAGE  right + TEXT -->
-
-
-<div class="timeline-row right">
-
-    <svg class="timeline-curve" viewBox="0 0 300 200" xmlns="http://www.w3.org/2000/svg">
-      <path
-     d="
-      M 0 0
-      C 0 120,
-        180 80,
-        300 200
-    "
-    fill="none"
-    stroke="#c48a2c"
-    stroke-width="2"
-    stroke-linecap="round"
-    stroke-linejoin="round"
-  />
-   </svg>
-    <div class="timeline-text">
-      <h3>Drying       </h3>
-      <p>
-        The shaped pottery is left to air-dry, allowing moisture to slowly evaporate.   </p>
-    </div>
-
-
-    <div class="timeline-image stacked">
-      <img loading="lazy" decoding="async" src="assets/images/craft/craft-img-4.jpeg" class="img-large">
-    </div>
-
-  </div>
-
-  <!-- SECTION 5 : LARGE + SMALL IMAGE left + TEXT -->
-
-
-<div class="timeline-row right">
-
-   <svg class="timeline-curve" viewBox="0 0 300 200" xmlns="http://www.w3.org/2000/svg">
-  <path
-    d="
-      M 300 0
-      C 300 120,
-        120 80,
-        0 200
-    "
-    fill="none"
-    stroke="#c48a2c"
-    stroke-width="2"
-    stroke-linecap="round"
-    stroke-linejoin="round"
-  />
-   </svg>
-
-    <div class="timeline-image stacked">
-      <img loading="lazy" decoding="async" src="assets/images/craft/craft-img-5.jpeg" class="img-large">
-    </div>
-
-    <div class="timeline-text">
-      <h3>Firing  </h3>
-      <p>
-        Dried pieces are fired in traditional kilns at high temperatures to harden them.
-      </p>
-    </div>
-
-    
-</div>
-
-  <!-- SECTION 6 : LARGE img right + TEXT -->
-
-
-<div class="timeline-row right">
-
-   <svg class="timeline-curve" viewBox="0 0 300 200" xmlns="http://www.w3.org/2000/svg">
-  <path
-    d="
-      M 0 0
-      C 0 120,
-        180 80,
-        300 200
-    "
-    fill="none"
-    stroke="#c48a2c"
-    stroke-width="2"
-    stroke-linecap="round"
-    stroke-linejoin="round"
-  />
- </svg>
-
-
-   <div class="timeline-text">
-      <h3>Finishing </h3>
-      <p>
-        Pots are polished or given simple surface treatments, ready for everyday use or display.
-      </p>
-    </div>
-
-    <div class="timeline-image stacked">
-      <img loading="lazy" decoding="async" src="assets/images/craft/craft-img-6.jpeg" class="img-large">
-    </div>
-
-    
-
-    
-
-</div>
-
-
-</div>
-
-</section>
-
-<section class="experience-section" style="background-color: #E9E4DC ;">
-  <div class="craft-exp"><h2>Shaped slowly. Fired carefully.
-      Finished with respect for material and time.
+    <!-- CENTER INTRO -->
+    <div class="timeline-center" data-motion="fade-up">
+      <span class="timeline-eyebrow">From Raw Earth to Timeless Form</span>
+      <h2>
+        Let the<br>
+        Craft begin.
       </h2>
-   </div>
+      <div class="timeline-intro-anchor" aria-hidden="true"></div>
+    </div>
+
+    <!-- STEP 1 -->
+    <article class="timeline-row left">
+      <div class="timeline-image single" data-motion="clip-left">
+        <img loading="lazy" decoding="async" src="assets/images/craft/craft-img-1.jpeg" alt="Artisans collecting and cleaning natural clay">
+      </div>
+      <div class="timeline-node" aria-hidden="true">01</div>
+      <div class="timeline-text" data-motion="fade-left">
+        <span class="timeline-step-label">Stage One</span>
+        <h3>Clay Collection</h3>
+        <p>Natural clay is sourced and carefully cleaned to remove stones and impurities before resting in the shade.</p>
+      </div>
+    </article>
+
+    <!-- STEP 2 -->
+    <article class="timeline-row right">
+      <div class="timeline-text" data-motion="fade-right">
+        <span class="timeline-step-label">Stage Two</span>
+        <h3>Clay Preparation</h3>
+        <p>Water is added and the clay is kneaded thoroughly until it becomes smooth, supple, and workable by hand.</p>
+      </div>
+      <div class="timeline-node" aria-hidden="true">02</div>
+      <div class="timeline-image single" data-motion="clip-right">
+        <img loading="lazy" decoding="async" src="assets/images/craft/craft-img-2.jpeg" alt="Kneading and preparing clay with water">
+      </div>
+    </article>
+
+    <!-- STEP 3 -->
+    <article class="timeline-row left">
+      <div class="timeline-image single" data-motion="clip-left">
+        <img loading="lazy" decoding="async" src="assets/images/craft/craft-img-3.jpeg" alt="Artisan shaping pottery on a spinning wheel">
+      </div>
+      <div class="timeline-node" aria-hidden="true">03</div>
+      <div class="timeline-text" data-motion="fade-left">
+        <span class="timeline-step-label">Stage Three</span>
+        <h3>Shaping on the Wheel</h3>
+        <p>Skilled artisans shape the clay on a spinning wheel, forming vessels and sculptural silhouettes with practiced precision.</p>
+      </div>
+    </article>
+
+    <!-- STEP 4 -->
+    <article class="timeline-row right">
+      <div class="timeline-text" data-motion="fade-right">
+        <span class="timeline-step-label">Stage Four</span>
+        <h3>Drying</h3>
+        <p>The shaped pottery is left to air-dry slowly beneath shaded eaves, allowing natural moisture to evaporate evenly.</p>
+      </div>
+      <div class="timeline-node" aria-hidden="true">04</div>
+      <div class="timeline-image single" data-motion="clip-right">
+        <img loading="lazy" decoding="async" src="assets/images/craft/craft-img-4.jpeg" alt="Handmade clay pots air drying in rows">
+      </div>
+    </article>
+
+    <!-- STEP 5 -->
+    <article class="timeline-row left">
+      <div class="timeline-image single" data-motion="clip-left">
+        <img loading="lazy" decoding="async" src="assets/images/craft/craft-img-5.jpeg" alt="Traditional wood kiln firing terracotta pottery">
+      </div>
+      <div class="timeline-node" aria-hidden="true">05</div>
+      <div class="timeline-text" data-motion="fade-left">
+        <span class="timeline-step-label">Stage Five</span>
+        <h3>Firing</h3>
+        <p>Dried pieces are stacked and fired in traditional kilns at high temperatures to lock in lasting strength and warmth.</p>
+      </div>
+    </article>
+
+    <!-- STEP 6 -->
+    <article class="timeline-row right">
+      <div class="timeline-text" data-motion="fade-right">
+        <span class="timeline-step-label">Stage Six</span>
+        <h3>Finishing</h3>
+        <p>Pots are gently polished or given understated natural surface treatments, ready for everyday living or display.</p>
+      </div>
+      <div class="timeline-node" aria-hidden="true">06</div>
+      <div class="timeline-image single" data-motion="clip-right">
+        <img loading="lazy" decoding="async" src="assets/images/craft/craft-img-6.jpeg" alt="Finished terracotta vessels ready for use">
+      </div>
+    </article>
+
+  </div>
+</section>
+
+<!-- CRAFT GALLERY -->
+<section class="experience-section experience-section--warm">
+  <div class="craft-exp" data-motion="fade-up">
+    <h2>Shaped slowly. Fired carefully.<br>Finished with respect for material and time.</h2>
+  </div>
 
   <div class="experience-grid">
-
-    <div class="exp-card tall">
+    <div class="exp-card tall" data-motion="scale-in">
       <div class="exp-slider">
-        <img loading="lazy" decoding="async" src="assets/images/craft/img-1.jpg" class="active">
-        <img loading="lazy" decoding="async" src="assets/images/craft/img-7.jpeg">
-        <img loading="lazy" decoding="async" src="assets/images/craft/img-4.jpg">
+        <img loading="lazy" decoding="async" src="assets/images/craft/img-1.jpg" alt="Handcrafted pottery detail" class="active">
+        <img loading="lazy" decoding="async" src="assets/images/craft/img-7.jpeg" alt="Artisan pottery work">
+        <img loading="lazy" decoding="async" src="assets/images/craft/img-4.jpg" alt="Clay vessels drying">
       </div>
     </div>
 
-    <div class="exp-card vtall">
+    <div class="exp-card vtall" data-motion="scale-in">
       <div class="exp-slider">
-        <img loading="lazy" decoding="async" src="assets/images/craft/img-2.jpg" class="active">
-        <img loading="lazy" decoding="async" src="assets/images/craft/img-8.jpeg">
-        <img loading="lazy" decoding="async" src="assets/images/craft/img-6.jpg">
+        <img loading="lazy" decoding="async" src="assets/images/craft/img-2.jpg" alt="Terracotta form study" class="active">
+        <img loading="lazy" decoding="async" src="assets/images/craft/img-8.jpeg" alt="Wheel-thrown clay pottery">
+        <img loading="lazy" decoding="async" src="assets/images/craft/img-6.jpg" alt="Finished earthen vessels">
       </div>
     </div>
 
-    <div class="exp-card tall">
+    <div class="exp-card tall" data-motion="scale-in">
       <div class="exp-slider">
-       <img loading="lazy" decoding="async" src="assets/images/craft/img-3.jpg" class="active">
-        <img loading="lazy" decoding="async" src="assets/images/craft/img-9.jpeg">
-        <img loading="lazy" decoding="async" src="assets/images/craft/img-12.jpg">
+        <img loading="lazy" decoding="async" src="assets/images/craft/img-3.jpg" alt="Natural clay preparation" class="active">
+        <img loading="lazy" decoding="async" src="assets/images/craft/img-9.jpeg" alt="Kiln pottery texture">
+        <img loading="lazy" decoding="async" src="assets/images/craft/img-12.jpg" alt="Handmade pottery collection">
       </div>
     </div>
 
-    <div class="exp-card medium">
+    <div class="exp-card medium" data-motion="scale-in">
       <div class="exp-slider">
-        <img loading="lazy" decoding="async" src="assets/images/craft/img-4.jpg" class="active">
-        <img loading="lazy" decoding="async" src="assets/images/craft/img-10.jpg">
-        <img loading="lazy" decoding="async" src="assets/images/craft/img-5.jpg">
+        <img loading="lazy" decoding="async" src="assets/images/craft/img-4.jpg" alt="Clay vessels resting" class="active">
+        <img loading="lazy" decoding="async" src="assets/images/craft/img-10.jpg" alt="Pottery craftsmanship">
+        <img loading="lazy" decoding="async" src="assets/images/craft/img-5.jpg" alt="Firing process">
       </div>
     </div>
 
-    <div class="exp-card short">
+    <div class="exp-card short" data-motion="scale-in">
       <div class="exp-slider">
-        <img loading="lazy" decoding="async" src="assets/images/craft/img-5.jpg" class="active">
-        <img loading="lazy" decoding="async" src="assets/images/craft/img-11.jpg">
-        <img loading="lazy" decoding="async" src="assets/images/craft/img-8.jpeg">
+        <img loading="lazy" decoding="async" src="assets/images/craft/img-5.jpg" alt="Traditional kiln" class="active">
+        <img loading="lazy" decoding="async" src="assets/images/craft/img-11.jpg" alt="Terracotta sculpture">
+        <img loading="lazy" decoding="async" src="assets/images/craft/img-8.jpeg" alt="Wheel pottery">
       </div>
     </div>
 
-    <div class="exp-card medium">
+    <div class="exp-card medium" data-motion="scale-in">
       <div class="exp-slider">
-        <img loading="lazy" decoding="async" src="assets/images/craft/img-6.jpg" class="active">
-        <img loading="lazy" decoding="async" src="assets/images/craft/img-12.jpg">
-        <img loading="lazy" decoding="async" src="assets/images/craft/img-2.jpg">
+        <img loading="lazy" decoding="async" src="assets/images/craft/img-6.jpg" alt="Finished clay vessels" class="active">
+        <img loading="lazy" decoding="async" src="assets/images/craft/img-12.jpg" alt="Artisan pottery showcase">
+        <img loading="lazy" decoding="async" src="assets/images/craft/img-2.jpg" alt="Hand-formed terracotta">
       </div>
     </div>
-
   </div>
-
-
-
 </section>
 
-<div class="page-transition" id="pageTransition">
-  <div class="transition-text">
-    <h1></h1>
-  </div>
-</div>
-
 <!-- CONTACT -->
-
-
-<section class="contact-modern fade-section" id="contact">
-  <div class="contact">
-    <h1>Contacts</h1>
-    </div>
+<section class="contact-modern" id="contact">
+  <div class="contact" data-motion="fade-up">
+    <h2>Contacts</h2>
+  </div>
   <div class="contact-container">
-   
-    <!-- LEFT : INFO -->
-    <div class="contact-info">
-      
+    <div class="contact-info" data-motion="fade-right">
       <h2>Get in Touch</h2>
       <p class="contact-intro">
         Reach out to us for workshop details, collaborations, or any queries
-        related to Aruvacode pottery and craft experiences.
+        related to Aruvakode pottery and craft experiences.
       </p>
 
       <div class="contact-list">
-
         <div class="contact-item">
-          <span class="icon">📍</span>
+          <span class="icon" aria-hidden="true">📍</span>
           <p>
-           Aruvacode, Nilambur, Kerala 679329<br>
+            Aruvakode, Nilambur, Kerala 679329<br>
             U769C+4W Nilambur, Kerala
           </p>
         </div>
-
         <div class="contact-item">
-          <span class="icon">📞</span>
+          <span class="icon" aria-hidden="true">📞</span>
           <p>
             <a href="tel:+914832731504">+ 9876543210</a>
           </p>
         </div>
-
         <div class="contact-item">
-          <span class="icon">✉️</span>
+          <span class="icon" aria-hidden="true">✉️</span>
           <p>
-            <a href="mailto:dtpcmalappuram@gmail.com">
-              claystudio@gmail.com
-            </a><br>
-            <a href="mailto:info@dtpcmalappuram.com">
-              info@claystudio.com
-            </a>
+            <a href="mailto:dtpcmalappuram@gmail.com">claystudio@gmail.com</a><br>
+            <a href="mailto:info@dtpcmalappuram.com">info@claystudio.com</a>
           </p>
         </div>
-
       </div>
     </div>
 
-    <!-- RIGHT : MAP -->
-    <div class="contact-map">
-      <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3912.9135086263223!2d76.2223577!3d11.267768100000001!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3ba63b0cb1007b77%3A0x776f737570cba669!2sClay%20Hands%20Pottery%20studio!5e0!3m2!1sen!2sin!4v1770731928401!5m2!1sen!2sin" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+    <div class="contact-map" data-motion="fade-left">
+      <iframe title="Clay Hands Pottery Studio Map" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3912.9135086263223!2d76.2223577!3d11.267768100000001!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3ba63b0cb1007b77%3A0x776f737570cba669!2sClay%20Hands%20Pottery%20studio!5e0!3m2!1sen!2sin!4v1770731928401!5m2!1sen!2sin" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
     </div>
-
   </div>
 
-  <!-- CONTACT FORM -->
-  <div class="contact-form-wrapper fade-section">
+  <div class="contact-form-wrapper" data-motion="fade-up">
     <h3>Send us a message</h3>
-
-    <form class="contact-form">
-      <input type="text" placeholder="Your Name" required>
-      <input type="email" placeholder="Your Email" required>
-      <textarea placeholder="Your Message" rows="4" required></textarea>
+    <form class="contact-form" novalidate>
+      <input type="text" name="name" placeholder="Your Name" required>
+      <input type="email" name="email" placeholder="Your Email" required>
+      <textarea name="message" placeholder="Your Message" rows="4" required></textarea>
       <button type="submit">Send Message</button>
+      <p class="form-status" role="status" aria-live="polite"></p>
     </form>
   </div>
-
 </section>
- 
+
 <footer>
-  <div class="logo" style="align-content: center; align-items: center; text-align: center; padding-left: 0px; margin-left: 0px; ">
-
-
-  <!-- CENTER LOGO -->
-   <a href="index.html"> 
-
-    <img id="logoImg" src="assets/images/logo.png"  alt="Kumbharam Village"
-  loading="eager"
-  decoding="async">
-    <h1>Kumbharam Village</h1>
-    <h2>Moulded by Time, Fired by Resilience</h2></a>
+  <div class="logo footer-logo">
+    <a href="index.html" class="nav-link" data-title="Welcome">
+      <img src="assets/images/logo.png" alt="Kumbharam Village" loading="lazy" decoding="async">
+      <span class="logo-title">Kumbharam Village</span>
+      <span class="logo-subtitle">Moulded by Time, Fired by Resilience</span>
+    </a>
   </div>
-  <br>
-   All rights reserved © 2026 Kumbharam Village
+  <p class="footer-copy">All rights reserved © 2026 Kumbharam Village</p>
 </footer>
-<script>
-    document.querySelectorAll('.exp-slider').forEach(slider => {
-  const images = slider.querySelectorAll('img');
-  let index = 0;
 
-  setInterval(() => {
-    images[index].classList.remove('active');
-    index = (index + 1) % images.length;
-    images[index].classList.add('active');
-  }, 6000);
-});
-</script>
+<div class="page-transition" id="pageTransition" aria-hidden="true">
+  <div class="transition-text">
+    <span class="transition-kicker">Kumbharam Village</span>
+    <p class="transition-heading"></p>
+  </div>
+</div>
+
+<script src="mobile-navigation.js"></script>
+<script src="media-optimizer.js"></script>
 <script src="craft.js"></script>
 <script src="transition.js"></script>
 <script src="animations.js"></script>
-<script src="media-optimizer.js"></script>
-<script src="mobile-navigation.js"></script>
-
 </body>
 </html>

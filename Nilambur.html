@@ -2,20 +2,22 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <title>Nilambur</title>
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nilambur — Kumbharam Village</title>
+  <meta name="description" content="Visit Nilambur, Kerala — famous for teak forests, Chaliyar river, and its close proximity to Aruvakode pottery village.">
   <link rel="icon" href="assets/favicon.png" type="image/png">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;0,600;1,400&family=Playfair+Display:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
 
-  <!-- Lora -->
-  <link href="https://fonts.googleapis.com/css2?family=Lora:wght@400;500&display=swap" rel="stylesheet">
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="responsive.css">
-  <link rel="stylesheet" href="style.css" >
-  <link rel="stylesheet" href="places.css" >
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="places.css">
+  <link rel="stylesheet" href="motion.css">
+  <link rel="stylesheet" href="responsive.css">
 </head>
 
-<body data-page-title="Shop">
+<body data-page-title="Nilambur">
 
 
 <header class="nav" >
@@ -29,8 +31,8 @@
   loading="eager"
   decoding="async">
 
-    <h1>Kumbharam Village</h1>
-    <h2>Moulded by Time, Fired by Resilience</h2>
+    <span class="logo-title">Kumbharam Village</span>
+    <span class="logo-subtitle">Moulded by Time, Fired by Resilience</span>
   </div>
 
   <!-- RIGHT NAV -->
@@ -73,7 +75,7 @@
    HERO IMAGE
 ================================ -->
 <section class="destination-hero">
-  <img loading="lazy" decoding="async" src="assets/images/places/Nilambur.jpeg" alt="Hanging Bridge Nilambur">
+  <img loading="lazy" decoding="async" src="assets/images/places/Nilambur.jpeg" alt="Nilambur teak forest landscape">
 </section>
 
 
@@ -142,10 +144,10 @@ on the banks of the river Chaliyar, December to February is the best time to vis
   <aside class="destination-sidebar">
 
     <!-- EXPLORE -->
-    <div class="sidebar-box explore-box">
-      <span class="icon">🏠</span>
-      <p>Explore more</p>
-    </div>
+    <a href="#explore-more" class="sidebar-box explore-box">
+      <span class="icon" aria-hidden="true">🧭</span>
+      <p>Explore more nearby</p>
+    </a>
 
     <!-- WEATHER -->
     <div class="sidebar-box weather-box">
@@ -165,7 +167,7 @@ on the banks of the river Chaliyar, December to February is the best time to vis
 
 </section>
 
-<section class="places-section">
+<section class="places-section" id="explore-more">
   <div class="places-header">
     <span class="places-subtitle">Discover more</span>
     <h2 class="places-title">Explore Another Place</h2>
@@ -175,7 +177,7 @@ on the banks of the river Chaliyar, December to February is the best time to vis
 
     <!-- CARD 1 -->
     <a href="Adyanpara Waterfall.html" class="place-card">
-      <img loading="lazy" decoding="async" src="assets/images/places/Adyanpara Waterfall.jpeg" alt="Arya Vaidya Sala Kottakkal">
+      <img loading="lazy" decoding="async" src="assets/images/places/Adyanpara Waterfall.jpeg" alt="Adyanpara Waterfall">
       <div class="place-overlay">
         <h3>Adyanpara Waterfall</h3>
       </div>
@@ -211,9 +213,9 @@ on the banks of the river Chaliyar, December to February is the best time to vis
 <!-- CONTACT -->
 
 
-<section class="contact-modern fade-section" id="contact">
+<section class="contact-modern" id="contact">
   <div class="contact">
-    <h1>Contacts</h1>
+    <h2>Contacts</h2>
     </div>
   <div class="contact-container">
    
@@ -266,7 +268,7 @@ on the banks of the river Chaliyar, December to February is the best time to vis
   </div>
 
   <!-- CONTACT FORM -->
-  <div class="contact-form-wrapper fade-section">
+  <div class="contact-form-wrapper">
     <h3>Send us a message</h3>
 
     <form class="contact-form">
@@ -280,17 +282,17 @@ on the banks of the river Chaliyar, December to February is the best time to vis
 </section>
  
 <footer>
-  <div class="logo" style="align-content: center; align-items: center; text-align: center; padding-left: 0px; margin-left: 0px; ">
+  <div class="logo" >
 
 
   <!-- CENTER LOGO -->
    <a href="index.html"> 
 
-    <img id="logoImg" src="assets/images/logo.png"  alt="Kumbharam Village"
+    <img src="assets/images/logo.png"  alt="Kumbharam Village"
   loading="eager"
   decoding="async">
-    <h1>Kumbharam Village</h1>
-    <h2>Moulded by Time, Fired by Resilience</h2></a>
+    <span class="logo-title">Kumbharam Village</span>
+    <span class="logo-subtitle">Moulded by Time, Fired by Resilience</span></a>
   </div>
   <br>
    All rights reserved © 2026 Kumbharam Village
@@ -301,5 +303,11 @@ on the banks of the river Chaliyar, December to February is the best time to vis
 <script src="media-optimizer.js"></script>
 <script src="transition.js"></script>
 <script src="animations.js"></script>
+<div class="page-transition" id="pageTransition" aria-hidden="true">
+  <div class="transition-text">
+    <span class="transition-kicker">Kumbharam Village</span>
+    <p class="transition-heading"></p>
+  </div>
+</div>
 </body>
 </html>

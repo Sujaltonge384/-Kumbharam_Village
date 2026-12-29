@@ -2,14 +2,18 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <title>Welcome </title>
-<link rel="icon" href="assets/favicon.png" type="image/png">
+  <title>Kumbharam Village — Aruvakode Pottery Heritage</title>
+  <meta name="description" content="Discover Kumbharam Village in Aruvakode, Nilambur — a living Kerala pottery heritage rooted in earth, craft, and community.">
+  <link rel="icon" href="assets/favicon.png" type="image/png">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-  <!-- Lora -->
-  <link href="https://fonts.googleapis.com/css2?family=Lora:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="responsive.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;0,600;1,400&family=Playfair+Display:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+
   <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="motion.css">
+  <link rel="stylesheet" href="responsive.css">
 </head>
 
 <body data-page-title="Home">
@@ -26,8 +30,8 @@
   loading="eager"
   decoding="async">
 
-    <h1>Kumbharam Village</h1>
-    <h2>Moulded by Time, Fired by Resilience</h2>
+    <span class="logo-title">Kumbharam Village</span>
+    <span class="logo-subtitle">Moulded by Time, Fired by Resilience</span>
   </div>
 
   <!-- RIGHT NAV -->
@@ -42,7 +46,7 @@
 
 
 <!-- HERO -->
-<section class="hero">
+<section class="hero hero-with-cue">
  
 <!-- HOME HERO BACKGROUND VIDEO -->
 <video
@@ -59,6 +63,15 @@
     type="video/mp4"
   >
 </video>
+  <div class="hero-overlay hero-overlay--warm"></div>
+  <div class="hero-caption">
+    <span class="hero-eyebrow">Aruvakode · Malappuram · Kerala</span>
+    <h1 class="hero-display">Moulded by Time,<br>Fired by Resilience</h1>
+  </div>
+  <a href="#story" class="scroll-cue" aria-label="Scroll">
+    <span class="scroll-cue-label">Scroll</span>
+    <span class="scroll-cue-line"></span>
+  </a>
 
 
   <!-- DARK OVERLAY (for readability) -->
@@ -68,7 +81,7 @@
 
 
 
-<section class="story-highlight-section">
+<section class="story-highlight-section" id="story">
 
   <p class="story-text" id="storyText">
     Nestled in Kerala, Aruvakode is more than a pottery village – <br>it is a living
@@ -102,7 +115,7 @@
         style="background-image:url('assets/images/about-img2.jpeg')"></div>
 
       <div class="ulaman-slide"
-        style="background-image:url('assets/images/about-img3\ .jpeg')"></div>
+        style="background-image:url('assets/images/about-img3 .jpeg')"></div>
     </div>
 
     <!-- ARROWS -->
@@ -142,10 +155,10 @@
 
   <!-- HEADING WRAPPER -->
   <div class="room-heading-container">
-    <h1 class="room-heading">
+    <h2 class="room-heading">
      Experience Aruvakode, where heritage and<br>
       handmade artistry come together.
-    </h1>
+    </h2>
   </div>
 
   <!-- ROW: ARROWS + SLIDER -->
@@ -224,7 +237,7 @@
           </div>
         </div>
 
-        <h3>Teracotta glass </h3>
+        <h3>Terracotta Glass</h3>
         <p>Naturally cools the liquid and enhances its taste. Its porous nature helps maintain freshness, making it a healthy and eco-friendly choice for everyday use</p>
       </div>
 
@@ -246,7 +259,7 @@
           </div>
         </div>
 
-        <h3>Terracotta jug</h3>
+        <h3>Terracotta Jug</h3>
         <p>Naturally cools water through its porous clay, enhancing taste and freshness. It is a healthy, eco-friendly choice for everyday use.</p>
       </div>
 
@@ -292,7 +305,7 @@
           </div>
         </div>
 
-        <h3>Terracotta flower pots</h3>
+        <h3>Terracotta Flower Pots</h3>
         <p>Breathable clay planters that keep plant roots cool and healthy by allowing air and moisture to pass naturally through the soil.
 </p>
     
@@ -333,28 +346,24 @@
         work blending tradition with everyday utility. This enduring art not only<br> 
         supports livelihoods but also preserves the identity and spirit of the community.
       </p>
+
+      <div class="learn-craft-btn">
+        <a href="craft.html">LEARN THE CRAFT</a>
+      </div>
     </div>
+
     <!-- LEFT IMAGE -->
     <div class="split-image left"></div>
-     
-    
-    
+
     <!-- RIGHT IMAGE -->
     <div class="split-image right"></div>
-
-    <!-- TEXT -->
-   
-   
-
   </div>
-<div class="learn-craft-btn">
-  <a href="craft.html">LEARN THE CRAFT</a>
-</div>
+
 </section>
 
 <section class="video-window-section">
 
-  <div class="bg-text">
+  <div class="bg-text" id="bgText" aria-hidden="true">
     POTTERY POTTERY POTTERY POTTERY POTTERY
   </div>
 
@@ -365,7 +374,7 @@
       muted
       playsinline
       preload="none"
-      poster="assets/images/window-video-poster.png"
+      poster="assets/images/window-video-poster.jpg"
     >
       <source
         data-src="assets/images/window-video.mp4"
@@ -393,8 +402,8 @@
 <section class="experience-section" id="shop">
 
   
-<h1 style="text-align: center; color: #643621; margin-bottom: 100px;">
-  Bring home a piece of tradition — explore and shop authentic handmade pottery</h1>
+<h2 class="experience-heading" style="text-align: center; color: #643621; margin-bottom: 72px; font-size: clamp(1.8rem, 3vw, 2.6rem); font-weight: 400;">
+  Bring home a piece of tradition — explore and shop authentic handmade pottery</h2>
 
   <div class="experience-grid">
 
@@ -493,7 +502,7 @@
 
     <!-- CARD 4 -->
      <a href="Adyanpara Waterfall.html" class="place-card">
-      <img loading="lazy" decoding="async" src="assets/images/places/Adyanpara Waterfall.jpeg" alt="Arya Vaidya Sala Kottakkal">
+      <img loading="lazy" decoding="async" src="assets/images/places/Adyanpara Waterfall.jpeg" alt="Adyanpara Waterfall">
       <div class="place-overlay">
         <h3>Adyanpara Waterfall</h3>
       </div>
@@ -533,9 +542,9 @@
 <!-- CONTACT -->
 
 
-<section class="contact-modern fade-section" id="contact">
+<section class="contact-modern" id="contact">
   <div class="contact">
-    <h1>Contacts</h1>
+    <h2>Contacts</h2>
     </div>
   <div class="contact-container">
    
@@ -588,7 +597,7 @@
   </div>
 
   <!-- CONTACT FORM -->
-  <div class="contact-form-wrapper fade-section">
+  <div class="contact-form-wrapper">
     <h3>Send us a message</h3>
 
     <form class="contact-form">
@@ -602,26 +611,27 @@
 </section>
  
 <footer>
-  <div class="logo" style="align-content: center; align-items: center; text-align: center; padding-left: 0px; margin-left: 0px; ">
+  <div class="logo" >
 
 
   <!-- CENTER LOGO -->
    <a href="index.html"> 
 
-    <img id="logoImg" src="assets/images/logo.png"  alt="Kumbharam Village"
+    <img src="assets/images/logo.png"  alt="Kumbharam Village"
   loading="eager"
   decoding="async">
-    <h1>Kumbharam Village</h1>
-    <h2>Moulded by Time, Fired by Resilience</h2></a>
+    <span class="logo-title">Kumbharam Village</span>
+    <span class="logo-subtitle">Moulded by Time, Fired by Resilience</span></a>
   </div>
   <br>
    All rights reserved © 2026 Kumbharam Village
 </footer>
 
 
-<div class="page-transition" id="pageTransition">
+<div class="page-transition" id="pageTransition" aria-hidden="true">
   <div class="transition-text">
-    <h1></h1>
+    <span class="transition-kicker">Kumbharam Village</span>
+    <p class="transition-heading"></p>
   </div>
 </div>
 

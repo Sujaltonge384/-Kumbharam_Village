@@ -2,16 +2,18 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <title>About</title>
+  <title>The Village — Kumbharam Village</title>
+  <meta name="description" content="Explore the history, community, values, and revival of Aruvakode pottery village in Nilambur, Kerala.">
   <link rel="icon" href="assets/favicon.png" type="image/png">
-
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-  <!-- Lora -->
-  <link href="https://fonts.googleapis.com/css2?family=Lora:wght@400;500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="responsive.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;0,600;1,400&family=Playfair+Display:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
 
   <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="motion.css">
+  <link rel="stylesheet" href="responsive.css">
 </head>
 
 <body data-page-title="About">
@@ -27,14 +29,14 @@
   loading="eager"
   decoding="async">
 
-    <h1>Kumbharam Village</h1>
-    <h2>Moulded by Time, Fired by Resilience</h2>
+    <span class="logo-title">Kumbharam Village</span>
+    <span class="logo-subtitle">Moulded by Time, Fired by Resilience</span>
   </div>
 
   <!-- RIGHT NAV -->
   <nav>
     <a href="index.html" class="nav-link" data-title="Welcome"style="margin-left: 0;">Home</a>
-    <a href="about.html" style="margin-left: 20px;">Village</a>
+    <a href="about.html" style="margin-left: 20px;" aria-current="page">Village</a>
     <a href="craft.html" style="margin-left: 20px;">Craft</a>
     <a href="shop.html" style="margin-left: 20px;">Shop</a>
     <a href="#contact" style="margin-left: 20px;">Contact</a>
@@ -44,18 +46,20 @@
 
 
 <!-- HERO -->
-<section class="hero-about">
-
-  <!-- BACKGROUND VIDEO -->
-  
-
-  <!-- DARK OVERLAY (for readability) -->
-  
-
+<section class="hero-about hero-with-cue">
+  <div class="hero-overlay hero-overlay--warm"></div>
+  <div class="hero-caption">
+    <span class="hero-eyebrow">Aruvakode · Nilambur · Kerala</span>
+    <h1 class="hero-display">Our Living Village</h1>
+  </div>
+  <a href="#village-story" class="scroll-cue" aria-label="Scroll to village story">
+    <span class="scroll-cue-label">Scroll</span>
+    <span class="scroll-cue-line"></span>
+  </a>
 </section>
 
 
-<section class="about-eco-section">
+<section class="about-eco-section" id="village-story">
 
 
 
@@ -83,7 +87,7 @@
       <img loading="lazy" decoding="async" src="assets/images/about 2 img2.jpg" alt="">
     </div>
     <div class="about-img">
-      <img loading="lazy" decoding="async" src="assets/images/about 2 img3.jpg " alt="">
+      <img loading="lazy" decoding="async" src="assets/images/about 2 img3.jpg" alt="">
     </div>
   </div>
 
@@ -94,7 +98,7 @@
 <section class="video-trigger-section">
   <h2 style="color: #643621;">Locate Aruvakode</h2>
   <div class="video-trigger-container" onclick="openVideoModal1()">
-    <img loading="lazy" decoding="async" src="assets/images/updated-map.jpeg" alt="Map 1" class="video-thumbnail">
+    <img loading="lazy" decoding="async" src="assets/images/updated-map.jpeg" alt="Map locating Aruvakode pottery village" class="video-thumbnail">
       <div class="map-overlay-text">Click to view location video</div>
   </div>
 </section>
@@ -167,7 +171,7 @@
 
 <section class="video-trigger-section-1">
   <div class="video-trigger-container" onclick="openVideoModal2()">
-    <img loading="lazy" decoding="async" src="assets/images/history.png" alt="Map 2" class="video-thumbnail">
+    <img loading="lazy" decoding="async" src="assets/images/history.png" alt="Historical view of Aruvakode pottery village" class="video-thumbnail">
       <div class="map-overlay-text">Click to view History video</div>
   </div>
 </section>
@@ -219,9 +223,9 @@
 <!-- CONTACT -->
 
 
-<section class="contact-modern fade-section" id="contact">
+<section class="contact-modern" id="contact">
   <div class="contact">
-    <h1>Contacts</h1>
+    <h2>Contacts</h2>
     </div>
   <div class="contact-container">
    
@@ -274,7 +278,7 @@
   </div>
 
   <!-- CONTACT FORM -->
-  <div class="contact-form-wrapper fade-section">
+  <div class="contact-form-wrapper">
     <h3>Send us a message</h3>
 
     <form class="contact-form">
@@ -288,24 +292,25 @@
 </section>
  
 <footer>
-  <div class="logo" style="align-content: center; align-items: center; text-align: center; padding-left: 0px; margin-left: 0px; ">
+  <div class="logo" >
 
 
   <!-- CENTER LOGO -->
    <a href="index.html"> 
 
-    <img id="logoImg" src="assets/images/logo.png"  alt="Kumbharam Village"
+    <img src="assets/images/logo.png"  alt="Kumbharam Village"
   loading="eager"
   decoding="async">
-    <h1>Kumbharam Village</h1>
-    <h2>Moulded by Time, Fired by Resilience</h2></a>
+    <span class="logo-title">Kumbharam Village</span>
+    <span class="logo-subtitle">Moulded by Time, Fired by Resilience</span></a>
   </div>
   <br>
    All rights reserved © 2026 Kumbharam Village
 </footer>
-<div class="page-transition" id="pageTransition">
+<div class="page-transition" id="pageTransition" aria-hidden="true">
   <div class="transition-text">
-    <h1></h1>
+    <span class="transition-kicker">Kumbharam Village</span>
+    <p class="transition-heading"></p>
   </div>
 </div>
 

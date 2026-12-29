@@ -215,7 +215,7 @@ justify-self: start;
   color: #fff;
 }
 
-hero-text {
+.hero-text {
   position: absolute;
   z-index: 3;
   height: 100%;
@@ -318,7 +318,7 @@ hero-text {
 }
 
 .section p {
-  font-size: 15 px;
+  font-size: 15px;
   text-align: center;
   color: #c28a2c;
 }
@@ -745,13 +745,13 @@ padding: 20PX;
 
 /* TOP IMAGE */
 .hero-card-top {
-  background-image: url('assets/images/img-\ \(3\).jfif');
+  background-image: url('assets/images/img- (3).jfif');
 }
 
 /* BOTTOM IMAGE */
 .hero-card-bottom {
-  background-image: url('assets/images/img-\ \(2\).jfif');
-  }
+  background-image: url('assets/images/img- (2).jfif');
+}
 
 /* DARK OVERLAY (important) */
 .hero-card::before {
@@ -947,7 +947,7 @@ padding: 20PX;
   align-items: flex-start;
   gap: 40px;
 }
-* CONTENT ROW */
+/* CONTENT ROW */
 .room-content {
   display: flex !important;
   flex-direction: row !important;
@@ -1318,14 +1318,14 @@ padding: 20PX;
 .split-image.left {
   left: 37%;
   transform: translateX(-50%) rotate(-3deg); /* start at center */
-  background-image: url('assets/images/image\ 1\ for\ carft.jpg.jpeg');
+  background-image: url('assets/images/image 1 for carft.jpg.jpeg');
 }
 
 /* RIGHT IMAGE */
 .split-image.right {
   right: 37%;
   transform: translateX(50%) rotate(3deg); /* start at center */
-  background-image: url('assets/images/image\ 2\ for\ carft.jpg.jpeg')
+  background-image: url('assets/images/image 2 for carft.jpg.jpeg');
 }
 
 /* TEXT BELOW */
@@ -2790,4 +2790,12 @@ html {
 .page-transition,
 .page-transition.active {
   pointer-events: none !important;
+}
+
+
+.split-text .learn-craft-btn {
+  margin-top: 28px;
+  position: relative;
+  top: auto;
+  z-index: 2;
 }

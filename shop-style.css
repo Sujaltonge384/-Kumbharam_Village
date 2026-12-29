@@ -29,21 +29,42 @@
   position: relative;
 }
 
+.hero-left-slide::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to top,
+    rgba(28, 16, 10, 0.72) 0%,
+    rgba(28, 16, 10, 0.18) 55%,
+    rgba(28, 16, 10, 0.1) 100%
+  );
+  z-index: 1;
+}
+
 .hero-text {
   position: absolute;
   bottom: 40px;
   left: 40px;
+  right: 40px;
   color: #fff;
+  z-index: 2;
+  height: auto;
+  padding-left: 0;
 }
 
 .hero-text h2 {
-  font-size: 36px;
-  font-family: 'Canela', serif;
+  font-size: clamp(1.7rem, 2.8vw, 2.4rem);
+  font-family: 'Canela', 'Playfair Display', Georgia, serif;
+  font-weight: 400;
+  letter-spacing: 1px;
 }
 
 .hero-text p {
   margin-top: 10px;
-  font-size: 14px;
+  font-size: 15px;
+  opacity: 0.92;
+  margin-bottom: 0;
 }
 
 /* RIGHT */
@@ -56,13 +77,27 @@
 .hero-right-card {
   position: relative;
   overflow: hidden;
+  border-radius: 6px;
+}
+
+.hero-right-card::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to top,
+    rgba(28, 16, 10, 0.62),
+    rgba(28, 16, 10, 0.25)
+  );
+  z-index: 1;
+  pointer-events: none;
 }
 
 .hero-right-card img {
   width: 100%;
   height: 100%;
   object-fit: cover;
-  transition: transform 0.6s ease;
+  transition: transform 0.8s cubic-bezier(0.22, 1, 0.36, 1);
 }
 
 /* ONLY RIGHT IMAGE ZOOM */
@@ -79,19 +114,20 @@
   justify-content: center;
   color: #fff;
   text-align: center;
+  z-index: 2;
+  padding: 20px;
+}
+
+.right-text h3 {
+  font-family: 'Canela', 'Playfair Display', Georgia, serif;
+  font-weight: 400;
+  letter-spacing: 1.4px;
+  font-size: clamp(1rem, 1.4vw, 1.35rem);
+  text-shadow: 0 4px 18px rgba(0, 0, 0, 0.35);
 }
 
 .right-text.bottom {
   flex-direction: column;
-}
-
-.hero-btn {
-  margin-top: 16px;
-  padding: 10px 24px;
-  background: #fff;
-  color: #000;
-  font-size: 13px;
-  text-decoration: none;
 }
 
 
@@ -222,12 +258,18 @@
   height: 46px;
   border-radius: 50%;
   border: none;
-  background-color: rgb(68, 36, 36);
-  font-size: 22px;
+  background-color: #643621;
+  color: #f4efe6;
+  font-size: 24px;
+  line-height: 1;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
   cursor: pointer;
-  opacity: 0;
-  pointer-events: none; /* IMPORTANT */
-  transition: opacity 0.3s ease, transform 0.3s ease;
+  opacity: 0.85;
+  pointer-events: auto;
+  box-shadow: 0 10px 26px rgba(45, 24, 14, 0.25);
+  transition: opacity 0.3s ease, transform 0.35s cubic-bezier(0.22, 1, 0.36, 1), background-color 0.3s ease;
   z-index: 10;
 }
 
@@ -372,7 +414,8 @@
   z-index: 2;
   align-items: center;
   align-content: center;
-  height: 130%x;
+  height: auto;
+  padding: 0 6%;
 }
 
 /* HEADING */

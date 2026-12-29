@@ -231,13 +231,15 @@ p {
 .reach-btn {
   font-size: 13px;
   padding: 6px 14px;
-  border: 1px solid #7fb43a;
-  color: #7fb43a;
+  border: 1px solid #643621;
+  color: #643621;
   text-decoration: none;
+  border-radius: 999px;
+  transition: background-color 0.3s ease, color 0.3s ease;
 }
 
 .reach-btn.primary {
-  background: #7fb43a;
+  background: #643621;
   color: #fff;
 }
 
@@ -247,45 +249,65 @@ p {
 .destination-sidebar {
   display: flex;
   flex-direction: column;
-  gap: 24px;
-
-  background: #E9E4DC;
-; /* important for contrast */
-  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+  gap: 20px;
+  background: transparent;
 }
 
 
 .sidebar-box {
-  border: 1px solid #e4e4e4;
-  padding: 24px;
+  background: #f4efe6;
+  border: 1px solid rgba(100, 54, 33, 0.12);
+  padding: 28px 24px;
   text-align: center;
-  border-radius: 6px;
+  border-radius: 10px;
+  box-shadow: 0 14px 36px rgba(40, 22, 12, 0.08);
 }
 
 /* EXPLORE */
 .explore-box {
-  color: #7fb43a;
+  color: #643621;
   font-weight: 500;
+  display: block;
+  text-decoration: none;
+  transition: background-color 0.35s ease, color 0.35s ease, transform 0.35s ease;
+}
+
+.explore-box:hover {
+  background: #643621;
+  color: #f4efe6;
+  transform: translateY(-3px);
+}
+
+.explore-box:hover p {
+  color: #f4efe6;
 }
 
 /* WEATHER */
 .weather-title {
-  font-size: 14px;
-  color: #666;
+  font-size: 13px;
+  letter-spacing: 0.6px;
+  color: #9c6b43;
 }
 
 .weather-temp {
-  font-size: 36px;
-  font-weight: 600;
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: 46px;
+  font-weight: 400;
+  color: #643621;
   margin: 10px 0;
 }
 
 /* MAP */
+.map-box {
+  padding: 12px;
+}
+
 .map-box iframe {
   width: 100%;
   height: 260px;
   border: 0;
-  border-radius: 4px;
+  border-radius: 6px;
+  display: block;
 }
 
 /* RESPONSIVE */

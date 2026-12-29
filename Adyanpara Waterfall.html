@@ -2,23 +2,23 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <title>Adyanpara Waterfall</title>
+  <title>The Village — Kumbharam Village</title>
+  <meta name="description" content="Explore the history, community, values, and revival of Aruvakode pottery village in Nilambur, Kerala.">
   <link rel="icon" href="assets/favicon.png" type="image/png">
-
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-  <!-- Lora -->
-  <link href="https://fonts.googleapis.com/css2?family=Lora:wght@400;500&display=swap" rel="stylesheet">
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="responsive.css">
-  <link rel="stylesheet" href="style.css" >
-  <link rel="stylesheet" href="places.css" >
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;0,600;1,400&family=Playfair+Display:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="motion.css">
+  <link rel="stylesheet" href="responsive.css">
 </head>
 
-<body data-page-title="Shop">
+<body data-page-title="About">
 
-
-<header class="nav" >
+<header class="nav">
 
   <!-- LEFT EMPTY SPACE (balances nav) -->
   <div class="nav-spacer"></div>
@@ -29,187 +29,203 @@
   loading="eager"
   decoding="async">
 
-    <h1>Kumbharam Village</h1>
-    <h2>Moulded by Time, Fired by Resilience</h2>
+    <span class="logo-title">Kumbharam Village</span>
+    <span class="logo-subtitle">Moulded by Time, Fired by Resilience</span>
   </div>
 
   <!-- RIGHT NAV -->
-   <nav>
-    <a href="index.html" class="nav-link" data-title="Welcome" style="margin-left: 0;">Home</a>
-    <a href="about.html">Village</a>
-    <a href="craft.html">Craft</a>
-    <a href="shop.html">Shop</a>
-    <a href="#contact">Contact</a>
+  <nav>
+    <a href="index.html" class="nav-link" data-title="Welcome"style="margin-left: 0;">Home</a>
+    <a href="about.html" style="margin-left: 20px;" aria-current="page">Village</a>
+    <a href="craft.html" style="margin-left: 20px;">Craft</a>
+    <a href="shop.html" style="margin-left: 20px;">Shop</a>
+    <a href="#contact" style="margin-left: 20px;">Contact</a>
   </nav>
 
 </header>
-<section class="hero-shop" id="shop">
 
-  <!-- BACKGROUND VIDEO -->
-  <video class="hero-video" autoplay muted loop playsinline
-       preload="none" data-lazy-video>
-  <source data-src="assets/images/places/nilambur-background.mp4"
-          type="video/mp4">
-</video>
 
-  <!-- DARK OVERLAY (for readability) -->
+<!-- HERO -->
+<section class="hero-about hero-with-cue">
+  <div class="hero-overlay hero-overlay--warm"></div>
+  <div class="hero-caption">
+    <span class="hero-eyebrow">Aruvakode · Nilambur · Kerala</span>
+    <h1 class="hero-display">Our Living Village</h1>
+  </div>
+  <a href="#village-story" class="scroll-cue" aria-label="Scroll to village story">
+    <span class="scroll-cue-label">Scroll</span>
+    <span class="scroll-cue-line"></span>
+  </a>
+</section>
+
+
+<section class="about-eco-section" id="village-story">
+
+
+
+    <!-- TEXT ROW -->
+  <div class="about-text-row">
+    <h2>
+      Crafting Life, Culture, <br>
+      and Community
+    </h2>
+
+    <div class="about-text">
+      <p>
+        Aruvakode is a living pottery village where tradition is shaped by hand and passed through generations. Rooted in community and craftsmanship, it celebrates the beauty of everyday creation while sustaining local livelihoods. Here, earth transforms into art, preserving culture and inspiring future makers.
+      </p>
+    </div>
+  </div>
+
+
+  <!-- IMAGE ROW -->
+  <div class="about-image-row">
+    <div class="about-img">
+      <img loading="lazy" decoding="async" src="assets/images/about 2 img1.jpg" alt="">
+    </div>
+    <div class="about-img">
+      <img loading="lazy" decoding="async" src="assets/images/about 2 img2.jpg" alt="">
+    </div>
+    <div class="about-img">
+      <img loading="lazy" decoding="async" src="assets/images/about 2 img3.jpg" alt="">
+    </div>
+  </div>
+
   
 
 </section>
 
-<!-- ===============================
-   DESTINATION HEADER
-================================ -->
-<section class="destination-header">
+<section class="video-trigger-section">
+  <h2 style="color: #643621;">Locate Aruvakode</h2>
+  <div class="video-trigger-container" onclick="openVideoModal1()">
+    <img loading="lazy" decoding="async" src="assets/images/updated-map.jpeg" alt="Map locating Aruvakode pottery village" class="video-thumbnail">
+      <div class="map-overlay-text">Click to view location video</div>
+  </div>
+</section>
 
-  <h1 class="destination-title" >Adyanpara Waterfall</h1>
+<div id="videoModal1" class="modal-overlay">
+  <div class="modal-content">
+    <span class="modal-close" onclick="closeVideoModal1()">&times;</span>
+    <video id="modalVideo1" controls preload="none"
+       data-click-to-load>
+      <source src="assets/images/New-map-video.mp4" type="video/mp4">
+    </video>
+  </div>
+</div>
 
+<section class="values-section">
+  <div class="values-overlay"></div>
 
+  <h2 class="values-title">Our values</h2>
 
+  <div class="values-cards">
+    <div class="value-card">
+      <h3>Tradition and <br>Craftsmanship</h3>
+      <p>
+    At Aruvakode, pottery is more than a livelihood — 
+    it is a heritage shaped through generations. 
+    The village preserves time-honored techniques while nurturing creativity,
+     ensuring that each handcrafted piece reflects culture, skill, and identity.
+      </p>
+    </div>
+
+    <div class="value-card">
+      <h3>Community First</h3>
+      <p>
+        The strength of Aruvakode lies in its people. Built on shared knowledge and collaboration, 
+        the village supports artisans by fostering dignity
+         in work, encouraging learning, and creating opportunities for sustainable growth.
+      </p>
+    </div>
+
+    <div class="value-card">
+      <h3>Sustainable Living</h3>
+      <p>
+       Rooted in the earth it shapes, Aruvakode embraces eco-friendly practices that respect nature.
+        By using local materials and traditional methods, 
+        the community promotes a balanced way of life that protects both environment and craft for the future.
+      </p>
+    </div>
+  </div>
 </section>
 
 
-<!-- ===============================
-   HERO IMAGE
-================================ -->
-<section class="destination-hero">
-  <img loading="lazy" decoding="async" src="assets/images/places/Adyanpara Waterfall.jpeg" alt="Hanging Bridge Nilambur">
+
+
+
+<section class="about-narrative">
+  <div class="about-narrative__content">
+    <h2 style="text-align: center; color: #643621 ;">Aruvakode Pottery Village: History and Decline of a Craft Tradition</h2>
+    <br>
+    <p>
+      Aruvacode, a small village in Malappuram, is a place where stories were once shaped in clay. For generations, nearly a hundred families of potters created everyday vessels—chulhas, urulis, and earthen pots—that formed the backbone of rural life. Pottery was not just a craft here; it was identity.<br><br>
+
+      With the arrival of plastic, steel, and aluminium in the late 20th century, this tradition began to fade. Raw materials became scarce, demand declined, and younger generations moved away. By the early 1990s, Aruvacode stood on the brink of collapse.<br><br>
+
+      The turning point came with the Kumbham Handicraft Project, led by designer and activist K. B. Jinan. The potters reimagined their craft, shifting from functional ware to architectural and decorative terracotta. Tiles, planters, and lifestyle products emerged—rooted in tradition, yet designed for contemporary spaces.<br><br>
+
+      Today, Aruvacode’s terracotta is sought after by architects and designers, standing as a quiet testament to revival, resilience, and the timeless strength of clay.
+    </p>
+  </div>
 </section>
 
+<section class="video-trigger-section-1">
+  <div class="video-trigger-container" onclick="openVideoModal2()">
+    <img loading="lazy" decoding="async" src="assets/images/history.png" alt="Historical view of Aruvakode pottery village" class="video-thumbnail">
+      <div class="map-overlay-text">Click to view History video</div>
+  </div>
+</section>
 
-<!-- ===============================
-   DESTINATION DETAILS
-================================ -->
+<div id="videoModal2" class="modal-overlay">
+  <div class="modal-content">
+    <span class="modal-close" onclick="closeVideoModal2()">&times;</span>
+    <video id="modalVideo2" controls preload="none"
+       data-click-to-load>
+      <source src="assets/images/history-video.mp4" type="video/mp4">
+    </video>
+  </div>
+</div>
 
-<section class="destination-details">
+<section class="history-section">
 
-  <!-- LEFT CONTENT -->
-  <div class="destination-main">
+  <!-- LEFT IMAGE -->
+  <div class="history-image"
+       style="background-image:url('assets/images/jinan.png')">
+  </div>
 
-    <h2>
-    The beautiful Adyanpara waterfall, nestled in the depths of the jungles, is an ideal picnic spot.
-    </h2>
+  <!-- RIGHT CONTENT -->
+  <div class="history-content">
+    <h2>CONTRIBUTION OF K B JINAN </h2>
 
     <p>
-      The beautiful Adyanpara waterfall, nestled in the depths of the jungles, is an ideal picnic spot. The seasonal waterfall is located at Kurumbalangode village of Nilambur taluk in Malappuram district. Though the waterfall dries up in the summer, it becomes a must-visit locale during the monsoons. The exotic flora and fauna, presence of migratory birds and picture-perfect surroundings  are a captivating sight. It is believed that the waterfalls have medicinal properties.<br>
-      As the waterfall is located in the hills, visitors must trek through slippery, rocky pathways to reach it. Those coming here can explore the surrounding forest areas, visit the teak museum at Nilambur, Nedumkayam, Kadalundi bird sanctuary, the Elembalai hill, Banglavu Kunnu and Thirumandhamkunnu temple. The waterfall is 10 km away from Nilambur and closer to the Kozhikode-Ooty highway. Nilambur is 70 km from Kozhikode city.
-
+    The transformation of Aruvakode from a fading pottery village into a thriving hub of contemporary design is 
+    a story of deep immersion rather than simple consulting. When designer and activist Jinan B. arrived,
+    he didn't approach the artisans with a clipboard and a lecture; instead, he moved into the village,
+    living alongside the potters to truly grasp the weight of their economic and creative struggles.
+    He recognized that while their technical mastery was flawless, their traditional product line had lost
+    its footing in a modern world. To bridge this gap, Jinan initiated a process of "unlearning,
+    " encouraging the artisans to step away from the constraints of the potter's wheel and rediscover the raw,
+    creative potential of clay through hand-modelling and intricate relief work.
+     This collaborative shift birthed the "Kumbham" collective, a structured guild that transformed 
+     a scattered group of struggling families into a unified force capable of handling massive architectural commissions.
+     By diversifying their craft into landscaping products, murals, and high-end home décor, Jinan helped the village pivot
+     from basic utility to sophisticated artistry. This strategic intervention didn't just preserve a dying tradition;
+     it restored the village’s economic pride. Today, the once-overlooked clay of Aruvakode has found a new life,
+     gracing the walls of corporate offices and luxury resorts across India, proving that when tradition is met
+     with empathetic design, it becomes timeless.
     </p>
 
-    <!-- HOW TO REACH -->
-    <h3 class="reach-title">How to Reach</h3>
-
-<div class="reach-wrapper">
-
-  <div class="reach-row">
-    <div class="reach-icon">
-      <img loading="lazy" decoding="async" src="assets/images/places/road.png" alt="Bus">
-    </div>
-    <div class="reach-content">
-      <span class="reach-mode">By Road</span>
-      <p>Nilambur Bus Stand, about 15 km</p>
-    </div>
   </div>
-
-  <div class="reach-row">
-    <div class="reach-icon">
-      <img loading="lazy" decoding="async" src="assets/images/places/train.png" alt="Train">
-    </div>
-    <div class="reach-content">
-      <span class="reach-mode">By Rail</span>
-      <p>Nilambur Railway Station, about 16 km</p>
-    </div>
-  </div>
-
-  <div class="reach-row">
-    <div class="reach-icon">
-      <img loading="lazy" decoding="async" src="assets/images/places/air.png" alt="Flight">
-    </div>
-    <div class="reach-content">
-      <span class="reach-mode">By Air</span>
-      <p>Calicut International Airport, about 50 km</p>
-    </div>
-  </div>
-
-</div>
-
-</div>
-
-  <!-- RIGHT SIDEBAR -->
-  <aside class="destination-sidebar">
-
-    <!-- EXPLORE -->
-    <div class="sidebar-box explore-box">
-      <span class="icon">🏠</span>
-      <p>Explore more</p>
-    </div>
-
-    <!-- WEATHER -->
-    <div class="sidebar-box weather-box">
-      <p class="weather-title">⛅ Weather Today</p>
-      <div class="weather-temp">
-        <span id="weatherTemp">--</span>°
-      </div>
-      <p id="weatherDesc">Loading...</p>
-    </div>
-
-    <!-- MAP -->
-    <div class="sidebar-box map-box">
-     <iframe src="https://www.google.com/maps/embed?pb=!1m13!1m8!1m3!1d500701.2699595045!2d76.203152!3d11.354518!3m2!1i1024!2i768!4f13.1!3m2!1m1!2zMTHCsDIxJzE2LjMiTiA3NsKwMTInMTEuNCJF!5e0!3m2!1sen!2sus!4v1770751079507!5m2!1sen!2sus" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>    </div>
-
-  </aside>
 
 </section>
 
-<section class="places-section">
-  <div class="places-header">
-    <span class="places-subtitle">Discover more</span>
-    <h2 class="places-title">Explore Another Place</h2>
-  </div>
-
-  <div class="places-grid">
-
-    <!-- CARD 1 -->
-    <a href="Nilambur.html" class="place-card">
-      <img loading="lazy" decoding="async" src="assets/images/places/Nilambur.jpeg" alt="Nilambur">
-      <div class="place-overlay">
-        <h3>Nilambur</h3>
-      </div>
-    </a>
-
-    <!-- CARD 2 -->
-    <a href="Thunchan Memorial.html" class="place-card">
-      <img loading="lazy" decoding="async" src="assets/images/places/Thunchan Memorial.jpeg" alt="Thunchan Memorial">
-      <div class="place-overlay">
-        <h3>Thunchan Memorial</h3>
-      </div>
-    </a>
-
-    <!-- CARD 3 -->
-    <a href="Hanging Bridge Nilambur.html" class="place-card">
-      <img loading="lazy" decoding="async" src="assets/images/places/hanging-bridge-nilambur.jpeg" alt="Hanging Bridge Nilambur">
-      <div class="place-overlay">
-        <h3>Hanging Bridge Nilambur</h3>
-      </div>
-    </a>
-
-    <!-- CARD 4 -->
-    <a href="Arya Vaidya.html" class="place-card">
-      <img loading="lazy" decoding="async" src="assets/images/places/Arya Vaidya Sala, Kottakkal.jpeg" alt="Arya Vaidya Sala Kottakkal">
-      <div class="place-overlay">
-        <h3>Arya Vaidya Sala, Kottakkal</h3>
-      </div>
-    </a>
-
-  </div>
-</section>
 
 <!-- CONTACT -->
 
 
-<section class="contact-modern fade-section" id="contact">
+<section class="contact-modern" id="contact">
   <div class="contact">
-    <h1>Contacts</h1>
+    <h2>Contacts</h2>
     </div>
   <div class="contact-container">
    
@@ -262,7 +278,7 @@
   </div>
 
   <!-- CONTACT FORM -->
-  <div class="contact-form-wrapper fade-section">
+  <div class="contact-form-wrapper">
     <h3>Send us a message</h3>
 
     <form class="contact-form">
@@ -276,24 +292,29 @@
 </section>
  
 <footer>
-  <div class="logo" style="align-content: center; align-items: center; text-align: center; padding-left: 0px; margin-left: 0px; ">
+  <div class="logo" >
 
 
   <!-- CENTER LOGO -->
    <a href="index.html"> 
 
-    <img id="logoImg" src="assets/images/logo.png"
-     alt="Kumbharam Village"
+    <img src="assets/images/logo.png"  alt="Kumbharam Village"
   loading="eager"
   decoding="async">
-    <h1>Kumbharam Village</h1>
-    <h2>Moulded by Time, Fired by Resilience</h2></a>
+    <span class="logo-title">Kumbharam Village</span>
+    <span class="logo-subtitle">Moulded by Time, Fired by Resilience</span></a>
   </div>
   <br>
    All rights reserved © 2026 Kumbharam Village
 </footer>
+<div class="page-transition" id="pageTransition" aria-hidden="true">
+  <div class="transition-text">
+    <span class="transition-kicker">Kumbharam Village</span>
+    <p class="transition-heading"></p>
+  </div>
+</div>
 
-<script src="weather.js"></script>
+
 <script src="mobile-navigation.js"></script>
 <script src="transition.js"></script>
 <script src="animations.js"></script>

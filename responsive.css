@@ -222,6 +222,7 @@ select:focus-visible {
     position: absolute;
     top: 50%;
     right: 14px;
+    transform: translateY(-50%);
     z-index: 1203;
     width: 46px;
     height: 46px;
